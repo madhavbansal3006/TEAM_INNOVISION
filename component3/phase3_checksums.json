@@ -1,0 +1,18 @@
+{
+ "note": "SHA-256 of the 13 files approved at the end of Phase 3. Earlier files are listed in phase1_checksums.json and phase2_checksums.json.",
+ "files": {
+  "c3.py": "b8a601b8afd1502f950d61b9bf6b3ac4cb1335ab797f5550bedb6be2e953eb4b",
+  "check_development_logs.py": "7df29529d273aa717b33e0c6423a2870b58a83306bb5f54e0e149e5c06b89123",
+  "component3_cli/__init__.py": "a3d84f93a70b2cec443635f51bce71c2dde7c0e9908cbaf1aecca2d18d7cf609",
+  "component3_cli/early.py": "65cb4748a6f231597115bc7419a7e54b22355ed3b16b3298f7d352068f2c2482",
+  "component3_cli/main.py": "918598f636ba8840a998f8204dbe3a2fecd87fe4fa00b68ff6da8b98fadc454b",
+  "component3_cli/streams.py": "978543a704e5080ec32d88fc6bf63005813d67ea59b92705ab3995b46715328f",
+  "docs/cli_v1.md": "e03ee0aae356c6755c0b21845ceb0c27ff7cd2e7a6823bebee5b4e33d7dc74d5",
+  "phase2_checksums.json": "e8bd7d1d8a2b2ddb1f8b7a9ee2ad86d492f871250396ee20cd5ec8e0e33bae48",
+  "tests_phase3/guarded_c3.py": "b5a6afdd35d0be8c9b4aecffccfdcabbc1178aeb2d2ea24516e358c71b66f9ff",
+  "tests_phase3/p3_helpers.py": "e70704f3dc1d60665cac6e843000f5daa7cdcd492d8f3ca090e5edcb552dfadd",
+  "tests_phase3/test_p3_cli.py": "1d31eb984cd01ed455e3dbeff12b2159301e63e950d072f14b9d63b5a6810a43",
+  "tests_phase3/test_p3_development_check.py": "b310b9867a6d2f06414f626889ae740947f6343af44bd6ee111c1aadc696fb75",
+  "verify_phase3.py": "1fade06c6f4421168f7ba62e7f4f039eb51063bc5c824a1e96a8d8359cb3531d"
+ }
+}

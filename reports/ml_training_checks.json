@@ -1,0 +1,1701 @@
+{
+ "entries": [
+  "road/ambient_dyno_drive_basic_long",
+  "road/ambient_dyno_drive_extended_long",
+  "road/ambient_dyno_idle_radio_infotainment",
+  "road/ambient_dyno_exercise_all_bits",
+  "road/ambient_highway_street_driving_long#train"
+ ],
+ "busy_ids": 67,
+ "change_list_sha256": "72ef0021198a824f48e36a8bded0f0680071e66268778fa778cf34c52362a892",
+ "numpy": "2.0.2",
+ "redraws": {
+  "no_valid_start": 0,
+  "no_changing_byte": 0,
+  "no_replay_source": 16,
+  "payload_unchanged": 98
+ },
+ "methods": {
+  "M1": {
+   "outer_incidents_by_c": {
+    "1.0": 409,
+    "1.25": 398,
+    "1.5": 403,
+    "2.0": 378
+   },
+   "chosen_c": null,
+   "check_A_passed": false,
+   "check_B_passed": false,
+   "made_up_average_at_chosen_c": null,
+   "model_c": 2.0,
+   "model_c_note": "least sensitive option; information-only because check A failed",
+   "outer_tests_by_c": {
+    "1.0": {
+     "road/ambient_dyno_drive_basic_long": {
+      "duration_us": 1250943530,
+      "alerts": 31,
+      "incidents": 5,
+      "active_us": 7600000,
+      "alerts_by_id": {
+       "636": 24,
+       "295": 7
+      }
+     },
+     "road/ambient_dyno_drive_extended_long": {
+      "duration_us": 657876346,
+      "alerts": 15,
+      "incidents": 3,
+      "active_us": 5700000,
+      "alerts_by_id": {
+       "2D7": 11,
+       "0F4": 4
+      }
+     },
+     "road/ambient_dyno_idle_radio_infotainment": {
+      "duration_us": 660784026,
+      "alerts": 71,
+      "incidents": 2,
+      "active_us": 7800000,
+      "alerts_by_id": {
+       "26E": 37,
+       "32D": 19,
+       "366": 8,
+       "2D2": 7
+      }
+     },
+     "road/ambient_dyno_exercise_all_bits": {
+      "duration_us": 2172804313,
+      "alerts": 8964,
+      "incidents": 90,
+      "active_us": 781022119,
+      "alerts_by_id": {
+       "32D": 6220,
+       "4C9": 1115,
+       "274": 880,
+       "03D": 187,
+       "153": 167,
+       "66C": 156,
+       "2E2": 100,
+       "51B": 54,
+       "2D7": 27,
+       "522": 12,
+       "00E": 9,
+       "107": 7,
+       "2B4": 7,
+       "636": 7,
+       "1CA": 6,
+       "5E1": 5,
+       "280": 3,
+       "430": 2
+      }
+     },
+     "road/ambient_highway_street_driving_long#train": {
+      "duration_us": 2951317592,
+      "alerts": 33783,
+      "incidents": 309,
+      "active_us": 2384802288,
+      "alerts_by_id": {
+       "2C1": 16974,
+       "3C1": 15117,
+       "193": 1027,
+       "434": 165,
+       "4FD": 118,
+       "20E": 91,
+       "580": 59,
+       "464": 55,
+       "662": 48,
+       "354": 42,
+       "6E0": 19,
+       "230": 16,
+       "207": 15,
+       "498": 15,
+       "5B3": 8,
+       "0A7": 4,
+       "239": 4,
+       "0BA": 2,
+       "19C": 2,
+       "2B4": 2
+      }
+     }
+    },
+    "1.25": {
+     "road/ambient_dyno_drive_basic_long": {
+      "duration_us": 1250943530,
+      "alerts": 31,
+      "incidents": 5,
+      "active_us": 7600000,
+      "alerts_by_id": {
+       "636": 24,
+       "295": 7
+      }
+     },
+     "road/ambient_dyno_drive_extended_long": {
+      "duration_us": 657876346,
+      "alerts": 5,
+      "incidents": 2,
+      "active_us": 2300000,
+      "alerts_by_id": {
+       "0F4": 3,
+       "2D7": 2
+      }
+     },
+     "road/ambient_dyno_idle_radio_infotainment": {
+      "duration_us": 660784026,
+      "alerts": 64,
+      "incidents": 2,
+      "active_us": 7800000,
+      "alerts_by_id": {
+       "26E": 37,
+       "32D": 19,
+       "366": 8
+      }
+     },
+     "road/ambient_dyno_exercise_all_bits": {
+      "duration_us": 2172804313,
+      "alerts": 8867,
+      "incidents": 88,
+      "active_us": 778122119,
+      "alerts_by_id": {
+       "32D": 6220,
+       "4C9": 1115,
+       "274": 879,
+       "03D": 187,
+       "153": 165,
+       "66C": 156,
+       "2E2": 86,
+       "522": 12,
+       "2D7": 11,
+       "00E": 8,
+       "107": 7,
+       "2B4": 7,
+       "636": 7,
+       "5E1": 4,
+       "1CA": 3
+      }
+     },
+     "road/ambient_highway_street_driving_long#train": {
+      "duration_us": 2951317592,
+      "alerts": 30031,
+      "incidents": 301,
+      "active_us": 2243702288,
+      "alerts_by_id": {
+       "3C1": 14573,
+       "2C1": 14313,
+       "193": 805,
+       "434": 120,
+       "580": 46,
+       "20E": 39,
+       "354": 35,
+       "464": 29,
+       "662": 21,
+       "207": 15,
+       "498": 13,
+       "230": 8,
+       "5B3": 4,
+       "6E0": 4,
+       "0BA": 2,
+       "2B4": 2,
+       "0A7": 1,
+       "19C": 1
+      }
+     }
+    },
+    "1.5": {
+     "road/ambient_dyno_drive_basic_long": {
+      "duration_us": 1250943530,
+      "alerts": 31,
+      "incidents": 5,
+      "active_us": 7600000,
+      "alerts_by_id": {
+       "636": 24,
+       "295": 7
+      }
+     },
+     "road/ambient_dyno_drive_extended_long": {
+      "duration_us": 657876346,
+      "alerts": 3,
+      "incidents": 2,
+      "active_us": 2100000,
+      "alerts_by_id": {
+       "0F4": 2,
+       "2D7": 1
+      }
+     },
+     "road/ambient_dyno_idle_radio_infotainment": {
+      "duration_us": 660784026,
+      "alerts": 64,
+      "incidents": 2,
+      "active_us": 7800000,
+      "alerts_by_id": {
+       "26E": 37,
+       "32D": 19,
+       "366": 8
+      }
+     },
+     "road/ambient_dyno_exercise_all_bits": {
+      "duration_us": 2172804313,
+      "alerts": 8838,
+      "incidents": 88,
+      "active_us": 776822119,
+      "alerts_by_id": {
+       "32D": 6212,
+       "4C9": 1115,
+       "274": 878,
+       "03D": 187,
+       "153": 164,
+       "66C": 156,
+       "2E2": 81,
+       "522": 10,
+       "00E": 7,
+       "107": 7,
+       "2B4": 7,
+       "636": 7,
+       "5E1": 4,
+       "2D7": 3
+      }
+     },
+     "road/ambient_highway_street_driving_long#train": {
+      "duration_us": 2951317592,
+      "alerts": 28547,
+      "incidents": 306,
+      "active_us": 2194902288,
+      "alerts_by_id": {
+       "3C1": 14036,
+       "2C1": 13633,
+       "193": 630,
+       "434": 97,
+       "580": 42,
+       "20E": 24,
+       "464": 24,
+       "354": 23,
+       "662": 16,
+       "498": 8,
+       "207": 7,
+       "230": 5,
+       "2B4": 2
+      }
+     }
+    },
+    "2.0": {
+     "road/ambient_dyno_drive_basic_long": {
+      "duration_us": 1250943530,
+      "alerts": 0,
+      "incidents": 0,
+      "active_us": 0,
+      "alerts_by_id": {}
+     },
+     "road/ambient_dyno_drive_extended_long": {
+      "duration_us": 657876346,
+      "alerts": 1,
+      "incidents": 1,
+      "active_us": 1000000,
+      "alerts_by_id": {
+       "0F4": 1
+      }
+     },
+     "road/ambient_dyno_idle_radio_infotainment": {
+      "duration_us": 660784026,
+      "alerts": 58,
+      "incidents": 2,
+      "active_us": 7500000,
+      "alerts_by_id": {
+       "26E": 31,
+       "32D": 19,
+       "366": 8
+      }
+     },
+     "road/ambient_dyno_exercise_all_bits": {
+      "duration_us": 2172804313,
+      "alerts": 8820,
+      "incidents": 88,
+      "active_us": 776122119,
+      "alerts_by_id": {
+       "32D": 6212,
+       "4C9": 1114,
+       "274": 876,
+       "03D": 187,
+       "153": 163,
+       "66C": 156,
+       "2E2": 76,
+       "522": 10,
+       "2B4": 7,
+       "636": 7,
+       "107": 6,
+       "00E": 3,
+       "5E1": 3
+      }
+     },
+     "road/ambient_highway_street_driving_long#train": {
+      "duration_us": 2951317592,
+      "alerts": 23422,
+      "incidents": 287,
+      "active_us": 1903502288,
+      "alerts_by_id": {
+       "3C1": 12714,
+       "2C1": 10151,
+       "193": 397,
+       "434": 72,
+       "464": 24,
+       "580": 20,
+       "354": 17,
+       "20E": 16,
+       "662": 5,
+       "230": 2,
+       "2B4": 2,
+       "498": 2
+      }
+     }
+    }
+   },
+   "coverage": {
+    "road/ambient_dyno_drive_basic_long": {
+     "covered_ids": 67,
+     "not_covered": [],
+     "not_scored_percent": 0.007
+    },
+    "road/ambient_dyno_drive_extended_long": {
+     "covered_ids": 64,
+     "not_covered": [
+      "28B",
+      "345",
+      "66C"
+     ],
+     "not_scored_percent": 9.125
+    },
+    "road/ambient_dyno_idle_radio_infotainment": {
+     "covered_ids": 67,
+     "not_covered": [],
+     "not_scored_percent": 0.036
+    },
+    "road/ambient_dyno_exercise_all_bits": {
+     "covered_ids": 64,
+     "not_covered": [
+      "28B",
+      "345",
+      "4CB"
+     ],
+     "not_scored_percent": 12.974
+    },
+    "road/ambient_highway_street_driving_long#train": {
+     "covered_ids": 67,
+     "not_covered": [],
+     "not_scored_percent": 0.63
+    }
+   },
+   "made_up_changes_by_c": {
+    "1.0": {
+     "by_type": {
+      "freeze": {
+       "missed": 90,
+       "detected": 8,
+       "confounded": 2
+      },
+      "fixed_byte": {
+       "detected": 16,
+       "missed": 84
+      },
+      "replay": {
+       "missed": 98,
+       "detected": 2
+      }
+     },
+     "detected_rate": {
+      "freeze": 0.08,
+      "fixed_byte": 0.16,
+      "replay": 0.02
+     },
+     "average": 0.08666666666666667,
+     "same_traffic_unchanged": {
+      "missed": 298,
+      "confounded": 2
+     },
+     "on_uncovered_ids": 2
+    },
+    "1.25": {
+     "by_type": {
+      "freeze": {
+       "missed": 93,
+       "detected": 6,
+       "confounded": 1
+      },
+      "fixed_byte": {
+       "detected": 15,
+       "missed": 85
+      },
+      "replay": {
+       "missed": 99,
+       "detected": 1
+      }
+     },
+     "detected_rate": {
+      "freeze": 0.06,
+      "fixed_byte": 0.15,
+      "replay": 0.01
+     },
+     "average": 0.07333333333333333,
+     "same_traffic_unchanged": {
+      "missed": 298,
+      "confounded": 1,
+      "detected": 1
+     },
+     "on_uncovered_ids": 2
+    },
+    "1.5": {
+     "by_type": {
+      "freeze": {
+       "missed": 93,
+       "detected": 6,
+       "confounded": 1
+      },
+      "fixed_byte": {
+       "detected": 15,
+       "missed": 85
+      },
+      "replay": {
+       "missed": 99,
+       "detected": 1
+      }
+     },
+     "detected_rate": {
+      "freeze": 0.06,
+      "fixed_byte": 0.15,
+      "replay": 0.01
+     },
+     "average": 0.07333333333333333,
+     "same_traffic_unchanged": {
+      "missed": 298,
+      "confounded": 1,
+      "detected": 1
+     },
+     "on_uncovered_ids": 2
+    },
+    "2.0": {
+     "by_type": {
+      "freeze": {
+       "missed": 94,
+       "detected": 5,
+       "confounded": 1
+      },
+      "fixed_byte": {
+       "detected": 14,
+       "missed": 86
+      },
+      "replay": {
+       "missed": 99,
+       "detected": 1
+      }
+     },
+     "detected_rate": {
+      "freeze": 0.05,
+      "fixed_byte": 0.14,
+      "replay": 0.01
+     },
+     "average": 0.06666666666666667,
+     "same_traffic_unchanged": {
+      "missed": 298,
+      "confounded": 1,
+      "detected": 1
+     },
+     "on_uncovered_ids": 2
+    }
+   },
+   "final_not_covered": [],
+   "final_limits_set_by": {
+    "road/ambient_dyno_exercise_all_bits": 27,
+    "road/ambient_highway_street_driving_long#train": 24,
+    "road/ambient_dyno_drive_extended_long": 8,
+    "road/ambient_dyno_drive_basic_long": 5,
+    "road/ambient_dyno_idle_radio_infotainment": 3
+   },
+   "final_limits": {
+    "00E": {
+     "base": 9.55988854259303,
+     "limit": 19.11977708518606,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "033": {
+     "base": 144.3922889883372,
+     "limit": 288.7845779766744,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "03C": {
+     "base": 149.42774938021813,
+     "limit": 298.85549876043626,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "03D": {
+     "base": 35.53440187629135,
+     "limit": 71.0688037525827,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "0A7": {
+     "base": 6.0816860639577754,
+     "limit": 12.163372127915551,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "0BA": {
+     "base": 42.473886613272825,
+     "limit": 84.94777322654565,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "0C0": {
+     "base": 19.03295648109534,
+     "limit": 38.06591296219068,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "0D0": {
+     "base": 24.84842757756876,
+     "limit": 49.69685515513752,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "0D7": {
+     "base": 32.26212624773567,
+     "limit": 64.52425249547134,
+     "set_by": "road/ambient_dyno_drive_extended_long"
+    },
+    "0F4": {
+     "base": 153.76413759506622,
+     "limit": 307.52827519013243,
+     "set_by": "road/ambient_dyno_drive_extended_long"
+    },
+    "107": {
+     "base": 5078.623834261185,
+     "limit": 10157.24766852237,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "125": {
+     "base": 136.4580360358088,
+     "limit": 272.9160720716176,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "130": {
+     "base": 5.8974050946058645,
+     "limit": 11.794810189211729,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "153": {
+     "base": 6406.3487933433735,
+     "limit": 12812.697586686747,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "162": {
+     "base": 5.35902124264823,
+     "limit": 10.71804248529646,
+     "set_by": "road/ambient_dyno_drive_basic_long"
+    },
+    "193": {
+     "base": 618.6433512579138,
+     "limit": 1237.2867025158275,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "19C": {
+     "base": 2.9905227349454697,
+     "limit": 5.981045469890939,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "1CA": {
+     "base": 50.027158950615515,
+     "limit": 100.05431790123103,
+     "set_by": "road/ambient_dyno_drive_extended_long"
+    },
+    "1D6": {
+     "base": 46.202799119415225,
+     "limit": 92.40559823883045,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "207": {
+     "base": 62.23673710146639,
+     "limit": 124.47347420293278,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "20E": {
+     "base": 18.998418476948903,
+     "limit": 37.996836953897805,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "230": {
+     "base": 27.769891883826944,
+     "limit": 55.53978376765389,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "239": {
+     "base": 1.0046928681656875,
+     "limit": 2.009385736331375,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "26E": {
+     "base": 738.806055684185,
+     "limit": 1477.61211136837,
+     "set_by": "road/ambient_dyno_idle_radio_infotainment"
+    },
+    "274": {
+     "base": 223.63323098390055,
+     "limit": 447.2664619678011,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "280": {
+     "base": 60.54440577896412,
+     "limit": 121.08881155792824,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "28B": {
+     "base": 8.456237269592215,
+     "limit": 16.91247453918443,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "295": {
+     "base": 276.51458886707246,
+     "limit": 553.0291777341449,
+     "set_by": "road/ambient_dyno_drive_basic_long"
+    },
+    "2A3": {
+     "base": 8.947088433262044,
+     "limit": 17.894176866524088,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "2B4": {
+     "base": 85.7980798554875,
+     "limit": 171.596159710975,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "2C1": {
+     "base": 6440.06362543843,
+     "limit": 12880.12725087686,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "2D2": {
+     "base": 24.79162253292209,
+     "limit": 49.58324506584418,
+     "set_by": "road/ambient_dyno_idle_radio_infotainment"
+    },
+    "2D7": {
+     "base": 58.395856274792315,
+     "limit": 116.79171254958463,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "2E1": {
+     "base": 5770.830627833458,
+     "limit": 11541.661255666915,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "2E2": {
+     "base": 712.6121156933642,
+     "limit": 1425.2242313867284,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "32D": {
+     "base": 1266.2558304689585,
+     "limit": 2532.511660937917,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "345": {
+     "base": 530.2172164229911,
+     "limit": 1060.4344328459822,
+     "set_by": "road/ambient_dyno_drive_extended_long"
+    },
+    "354": {
+     "base": 42.134218406156,
+     "limit": 84.268436812312,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "366": {
+     "base": 11.25733159093647,
+     "limit": 22.51466318187294,
+     "set_by": "road/ambient_dyno_idle_radio_infotainment"
+    },
+    "3C1": {
+     "base": 494.756103962933,
+     "limit": 989.512207925866,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "3E4": {
+     "base": 858.9506494270313,
+     "limit": 1717.9012988540626,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "407": {
+     "base": 3.475145577486272,
+     "limit": 6.950291154972544,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "430": {
+     "base": 113.06616094803654,
+     "limit": 226.13232189607308,
+     "set_by": "road/ambient_dyno_drive_extended_long"
+    },
+    "434": {
+     "base": 27.276007595253823,
+     "limit": 54.552015190507646,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "464": {
+     "base": 324.48586085762486,
+     "limit": 648.9717217152497,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "497": {
+     "base": 85.30904934068043,
+     "limit": 170.61809868136086,
+     "set_by": "road/ambient_dyno_drive_extended_long"
+    },
+    "498": {
+     "base": 52.588688187239924,
+     "limit": 105.17737637447985,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "4C9": {
+     "base": 4914.822193068263,
+     "limit": 9829.644386136526,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "4CB": {
+     "base": 105.79607103273004,
+     "limit": 211.59214206546008,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "4E7": {
+     "base": 350.05367278069747,
+     "limit": 700.1073455613949,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "4FD": {
+     "base": 903.9803321722753,
+     "limit": 1807.9606643445507,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "51B": {
+     "base": 0.39258878797923014,
+     "limit": 0.7851775759584603,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "522": {
+     "base": 4695.081942971225,
+     "limit": 9390.16388594245,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "55C": {
+     "base": 190.49314252276915,
+     "limit": 380.9862850455383,
+     "set_by": "road/ambient_dyno_drive_basic_long"
+    },
+    "577": {
+     "base": 52.36048473122346,
+     "limit": 104.72096946244692,
+     "set_by": "road/ambient_dyno_drive_extended_long"
+    },
+    "580": {
+     "base": 26.358404270017683,
+     "limit": 52.716808540035366,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "585": {
+     "base": 437.0507688593329,
+     "limit": 874.1015377186658,
+     "set_by": "road/ambient_dyno_drive_extended_long"
+    },
+    "5B3": {
+     "base": 35.969856249885694,
+     "limit": 71.93971249977139,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "5E1": {
+     "base": 158.4676634635238,
+     "limit": 316.9353269270476,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "636": {
+     "base": 11.511468638033747,
+     "limit": 23.022937276067495,
+     "set_by": "road/ambient_dyno_drive_basic_long"
+    },
+    "65C": {
+     "base": 9.559297733974216,
+     "limit": 19.11859546794843,
+     "set_by": "road/ambient_dyno_drive_basic_long"
+    },
+    "662": {
+     "base": 34.95428693270591,
+     "limit": 69.90857386541182,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "66C": {
+     "base": 9.164886487902423,
+     "limit": 18.329772975804847,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "684": {
+     "base": 829.4690394713929,
+     "limit": 1658.9380789427858,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "69E": {
+     "base": 91.38155372705857,
+     "limit": 182.76310745411715,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "6E0": {
+     "base": 69.45916590455866,
+     "limit": 138.91833180911732,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "6FC": {
+     "base": 9.881527328947215,
+     "limit": 19.76305465789443,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    }
+   }
+  },
+  "B0": {
+   "outer_incidents_by_c": {
+    "1.0": 611,
+    "1.25": 390,
+    "1.5": 357,
+    "2.0": 296
+   },
+   "chosen_c": null,
+   "check_A_passed": false,
+   "check_B_passed": false,
+   "made_up_average_at_chosen_c": null,
+   "model_c": 2.0,
+   "model_c_note": "least sensitive option; information-only because check A failed",
+   "outer_tests_by_c": {
+    "1.0": {
+     "road/ambient_dyno_drive_basic_long": {
+      "duration_us": 1250943530,
+      "alerts": 654,
+      "incidents": 127,
+      "active_us": 333600000,
+      "alerts_by_id": {
+       "51B": 582,
+       "636": 32,
+       "125": 29,
+       "207": 7,
+       "295": 3,
+       "274": 1
+      }
+     },
+     "road/ambient_dyno_drive_extended_long": {
+      "duration_us": 657876346,
+      "alerts": 978,
+      "incidents": 75,
+      "active_us": 458300000,
+      "alerts_by_id": {
+       "51B": 828,
+       "2D7": 86,
+       "66C": 57,
+       "662": 3,
+       "0D0": 1,
+       "0F4": 1,
+       "19C": 1,
+       "280": 1
+      }
+     },
+     "road/ambient_dyno_idle_radio_infotainment": {
+      "duration_us": 660784026,
+      "alerts": 45,
+      "incidents": 3,
+      "active_us": 7400000,
+      "alerts_by_id": {
+       "26E": 21,
+       "66C": 14,
+       "32D": 10
+      }
+     },
+     "road/ambient_dyno_exercise_all_bits": {
+      "duration_us": 2172804313,
+      "alerts": 9095,
+      "incidents": 93,
+      "active_us": 792022119,
+      "alerts_by_id": {
+       "32D": 6262,
+       "4C9": 1115,
+       "274": 902,
+       "03D": 187,
+       "2D7": 172,
+       "153": 171,
+       "2E2": 143,
+       "162": 18,
+       "1CA": 16,
+       "662": 15,
+       "5E1": 13,
+       "19C": 11,
+       "636": 9,
+       "6FC": 9,
+       "107": 7,
+       "2B4": 7,
+       "66C": 7,
+       "0D0": 6,
+       "280": 6,
+       "55C": 6,
+       "4E7": 4,
+       "522": 4,
+       "033": 3,
+       "0D7": 1,
+       "239": 1
+      }
+     },
+     "road/ambient_highway_street_driving_long#train": {
+      "duration_us": 2951317592,
+      "alerts": 12768,
+      "incidents": 313,
+      "active_us": 1431500000,
+      "alerts_by_id": {
+       "3C1": 7148,
+       "2C1": 3146,
+       "193": 1056,
+       "434": 589,
+       "580": 287,
+       "4FD": 174,
+       "230": 165,
+       "6E0": 66,
+       "354": 46,
+       "430": 31,
+       "207": 29,
+       "498": 20,
+       "2B4": 10,
+       "464": 1
+      }
+     }
+    },
+    "1.25": {
+     "road/ambient_dyno_drive_basic_long": {
+      "duration_us": 1250943530,
+      "alerts": 68,
+      "incidents": 8,
+      "active_us": 14500000,
+      "alerts_by_id": {
+       "636": 32,
+       "125": 28,
+       "207": 7,
+       "274": 1
+      }
+     },
+     "road/ambient_dyno_drive_extended_long": {
+      "duration_us": 657876346,
+      "alerts": 148,
+      "incidents": 2,
+      "active_us": 10800000,
+      "alerts_by_id": {
+       "2D7": 86,
+       "66C": 57,
+       "662": 3,
+       "0F4": 1,
+       "19C": 1
+      }
+     },
+     "road/ambient_dyno_idle_radio_infotainment": {
+      "duration_us": 660784026,
+      "alerts": 45,
+      "incidents": 3,
+      "active_us": 7400000,
+      "alerts_by_id": {
+       "26E": 21,
+       "66C": 14,
+       "32D": 10
+      }
+     },
+     "road/ambient_dyno_exercise_all_bits": {
+      "duration_us": 2172804313,
+      "alerts": 9019,
+      "incidents": 91,
+      "active_us": 787122119,
+      "alerts_by_id": {
+       "32D": 6262,
+       "4C9": 1114,
+       "274": 893,
+       "03D": 187,
+       "2D7": 172,
+       "153": 170,
+       "2E2": 116,
+       "162": 16,
+       "1CA": 16,
+       "662": 15,
+       "5E1": 10,
+       "19C": 9,
+       "107": 7,
+       "2B4": 7,
+       "636": 7,
+       "0D0": 6,
+       "6FC": 5,
+       "55C": 3,
+       "033": 2,
+       "522": 2
+      }
+     },
+     "road/ambient_highway_street_driving_long#train": {
+      "duration_us": 2951317592,
+      "alerts": 9611,
+      "incidents": 286,
+      "active_us": 1136600000,
+      "alerts_by_id": {
+       "3C1": 4604,
+       "2C1": 2952,
+       "193": 877,
+       "434": 564,
+       "580": 241,
+       "230": 127,
+       "4FD": 118,
+       "6E0": 61,
+       "354": 40,
+       "498": 16,
+       "2B4": 10,
+       "464": 1
+      }
+     }
+    },
+    "1.5": {
+     "road/ambient_dyno_drive_basic_long": {
+      "duration_us": 1250943530,
+      "alerts": 65,
+      "incidents": 7,
+      "active_us": 13400000,
+      "alerts_by_id": {
+       "636": 32,
+       "125": 26,
+       "207": 7
+      }
+     },
+     "road/ambient_dyno_drive_extended_long": {
+      "duration_us": 657876346,
+      "alerts": 102,
+      "incidents": 1,
+      "active_us": 9800000,
+      "alerts_by_id": {
+       "2D7": 86,
+       "66C": 14,
+       "662": 2
+      }
+     },
+     "road/ambient_dyno_idle_radio_infotainment": {
+      "duration_us": 660784026,
+      "alerts": 31,
+      "incidents": 2,
+      "active_us": 5800000,
+      "alerts_by_id": {
+       "26E": 21,
+       "32D": 10
+      }
+     },
+     "road/ambient_dyno_exercise_all_bits": {
+      "duration_us": 2172804313,
+      "alerts": 8956,
+      "incidents": 89,
+      "active_us": 781122119,
+      "alerts_by_id": {
+       "32D": 6262,
+       "4C9": 1114,
+       "274": 889,
+       "03D": 187,
+       "2D7": 172,
+       "153": 168,
+       "2E2": 76,
+       "1CA": 16,
+       "662": 14,
+       "162": 13,
+       "19C": 8,
+       "5E1": 8,
+       "2B4": 7,
+       "636": 7,
+       "107": 6,
+       "0D0": 4,
+       "033": 2,
+       "6FC": 2,
+       "55C": 1
+      }
+     },
+     "road/ambient_highway_street_driving_long#train": {
+      "duration_us": 2951317592,
+      "alerts": 7453,
+      "incidents": 258,
+      "active_us": 942900000,
+      "alerts_by_id": {
+       "3C1": 2951,
+       "2C1": 2806,
+       "193": 747,
+       "434": 535,
+       "580": 202,
+       "230": 106,
+       "6E0": 57,
+       "354": 38,
+       "498": 8,
+       "2B4": 2,
+       "464": 1
+      }
+     }
+    },
+    "2.0": {
+     "road/ambient_dyno_drive_basic_long": {
+      "duration_us": 1250943530,
+      "alerts": 51,
+      "incidents": 7,
+      "active_us": 11400000,
+      "alerts_by_id": {
+       "636": 26,
+       "125": 18,
+       "207": 7
+      }
+     },
+     "road/ambient_dyno_drive_extended_long": {
+      "duration_us": 657876346,
+      "alerts": 99,
+      "incidents": 1,
+      "active_us": 9600000,
+      "alerts_by_id": {
+       "2D7": 84,
+       "66C": 14,
+       "662": 1
+      }
+     },
+     "road/ambient_dyno_idle_radio_infotainment": {
+      "duration_us": 660784026,
+      "alerts": 19,
+      "incidents": 2,
+      "active_us": 5500000,
+      "alerts_by_id": {
+       "26E": 10,
+       "32D": 9
+      }
+     },
+     "road/ambient_dyno_exercise_all_bits": {
+      "duration_us": 2172804313,
+      "alerts": 7881,
+      "incidents": 82,
+      "active_us": 684622119,
+      "alerts_by_id": {
+       "32D": 6262,
+       "4C9": 1113,
+       "2D7": 168,
+       "153": 158,
+       "2E2": 60,
+       "03D": 42,
+       "1CA": 16,
+       "274": 12,
+       "662": 11,
+       "162": 10,
+       "636": 7,
+       "19C": 6,
+       "107": 5,
+       "5E1": 5,
+       "0D0": 4,
+       "033": 1,
+       "6FC": 1
+      }
+     },
+     "road/ambient_highway_street_driving_long#train": {
+      "duration_us": 2951317592,
+      "alerts": 5298,
+      "incidents": 204,
+      "active_us": 711900000,
+      "alerts_by_id": {
+       "2C1": 2548,
+       "3C1": 1481,
+       "193": 519,
+       "434": 434,
+       "580": 166,
+       "230": 69,
+       "6E0": 45,
+       "354": 30,
+       "498": 4,
+       "2B4": 2
+      }
+     }
+    }
+   },
+   "coverage": {
+    "road/ambient_dyno_drive_basic_long": {
+     "covered_ids": 67,
+     "not_covered": [],
+     "not_scored_percent": 0.007
+    },
+    "road/ambient_dyno_drive_extended_long": {
+     "covered_ids": 65,
+     "not_covered": [
+      "28B",
+      "345"
+     ],
+     "not_scored_percent": 9.151
+    },
+    "road/ambient_dyno_idle_radio_infotainment": {
+     "covered_ids": 67,
+     "not_covered": [],
+     "not_scored_percent": 0.036
+    },
+    "road/ambient_dyno_exercise_all_bits": {
+     "covered_ids": 65,
+     "not_covered": [
+      "28B",
+      "345"
+     ],
+     "not_scored_percent": 13.127
+    },
+    "road/ambient_highway_street_driving_long#train": {
+     "covered_ids": 67,
+     "not_covered": [],
+     "not_scored_percent": 0.63
+    }
+   },
+   "made_up_changes_by_c": {
+    "1.0": {
+     "by_type": {
+      "freeze": {
+       "missed": 94,
+       "detected": 4,
+       "confounded": 2
+      },
+      "fixed_byte": {
+       "missed": 89,
+       "detected": 10,
+       "confounded": 1
+      },
+      "replay": {
+       "missed": 99,
+       "detected": 1
+      }
+     },
+     "detected_rate": {
+      "freeze": 0.04,
+      "fixed_byte": 0.1,
+      "replay": 0.01
+     },
+     "average": 0.05000000000000001,
+     "same_traffic_unchanged": {
+      "missed": 297,
+      "confounded": 3
+     },
+     "on_uncovered_ids": 1
+    },
+    "1.25": {
+     "by_type": {
+      "freeze": {
+       "missed": 94,
+       "detected": 5,
+       "confounded": 1
+      },
+      "fixed_byte": {
+       "missed": 89,
+       "detected": 11
+      },
+      "replay": {
+       "missed": 99,
+       "detected": 1
+      }
+     },
+     "detected_rate": {
+      "freeze": 0.05,
+      "fixed_byte": 0.11,
+      "replay": 0.01
+     },
+     "average": 0.05666666666666667,
+     "same_traffic_unchanged": {
+      "missed": 299,
+      "confounded": 1
+     },
+     "on_uncovered_ids": 1
+    },
+    "1.5": {
+     "by_type": {
+      "freeze": {
+       "missed": 94,
+       "detected": 5,
+       "confounded": 1
+      },
+      "fixed_byte": {
+       "missed": 90,
+       "detected": 10
+      },
+      "replay": {
+       "missed": 99,
+       "detected": 1
+      }
+     },
+     "detected_rate": {
+      "freeze": 0.05,
+      "fixed_byte": 0.1,
+      "replay": 0.01
+     },
+     "average": 0.053333333333333344,
+     "same_traffic_unchanged": {
+      "missed": 299,
+      "confounded": 1
+     },
+     "on_uncovered_ids": 1
+    },
+    "2.0": {
+     "by_type": {
+      "freeze": {
+       "missed": 94,
+       "detected": 5,
+       "confounded": 1
+      },
+      "fixed_byte": {
+       "missed": 92,
+       "detected": 8
+      },
+      "replay": {
+       "missed": 99,
+       "detected": 1
+      }
+     },
+     "detected_rate": {
+      "freeze": 0.05,
+      "fixed_byte": 0.08,
+      "replay": 0.01
+     },
+     "average": 0.04666666666666667,
+     "same_traffic_unchanged": {
+      "missed": 299,
+      "confounded": 1
+     },
+     "on_uncovered_ids": 1
+    }
+   },
+   "final_not_covered": [],
+   "final_limits_set_by": {
+    "road/ambient_dyno_drive_basic_long": 8,
+    "road/ambient_dyno_exercise_all_bits": 36,
+    "road/ambient_highway_street_driving_long#train": 15,
+    "road/ambient_dyno_idle_radio_infotainment": 3,
+    "road/ambient_dyno_drive_extended_long": 5
+   },
+   "final_limits": {
+    "00E": {
+     "base": 3158.5845040644253,
+     "limit": 6317.169008128851,
+     "set_by": "road/ambient_dyno_drive_basic_long"
+    },
+    "033": {
+     "base": 835.4959308812553,
+     "limit": 1670.9918617625106,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "03C": {
+     "base": 491.4779215755953,
+     "limit": 982.9558431511906,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "03D": {
+     "base": 142.18788712811988,
+     "limit": 284.37577425623977,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "0A7": {
+     "base": 429.4948903071251,
+     "limit": 858.9897806142502,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "0BA": {
+     "base": 382.3613952035354,
+     "limit": 764.7227904070708,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "0C0": {
+     "base": 499.5216250761291,
+     "limit": 999.0432501522582,
+     "set_by": "road/ambient_dyno_drive_basic_long"
+    },
+    "0D0": {
+     "base": 1053.8112954330802,
+     "limit": 2107.6225908661604,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "0D7": {
+     "base": 404.73695127476265,
+     "limit": 809.4739025495253,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "0F4": {
+     "base": 998.8828597775882,
+     "limit": 1997.7657195551765,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "107": {
+     "base": 9578.39314694896,
+     "limit": 19156.78629389792,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "125": {
+     "base": 69664.39477239159,
+     "limit": 139328.78954478318,
+     "set_by": "road/ambient_dyno_drive_basic_long"
+    },
+    "130": {
+     "base": 97.27202441694767,
+     "limit": 194.54404883389535,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "153": {
+     "base": 11731.855746835636,
+     "limit": 23463.71149367127,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "162": {
+     "base": 706.696277162776,
+     "limit": 1413.392554325552,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "193": {
+     "base": 1991.0664300717228,
+     "limit": 3982.1328601434457,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "19C": {
+     "base": 1026.504295473304,
+     "limit": 2053.008590946608,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "1CA": {
+     "base": 3716.39613160751,
+     "limit": 7432.79226321502,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "1D6": {
+     "base": 398.2669385599827,
+     "limit": 796.5338771199654,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "207": {
+     "base": 295.6776867177153,
+     "limit": 591.3553734354306,
+     "set_by": "road/ambient_dyno_drive_basic_long"
+    },
+    "20E": {
+     "base": 110.76970043524015,
+     "limit": 221.5394008704803,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "230": {
+     "base": 3765.689884880225,
+     "limit": 7531.37976976045,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "239": {
+     "base": 8.334520950361977,
+     "limit": 16.669041900723954,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "26E": {
+     "base": 1117.0038365438809,
+     "limit": 2234.0076730877618,
+     "set_by": "road/ambient_dyno_idle_radio_infotainment"
+    },
+    "274": {
+     "base": 1879.8750905267061,
+     "limit": 3759.7501810534122,
+     "set_by": "road/ambient_dyno_drive_basic_long"
+    },
+    "280": {
+     "base": 821.9702492424451,
+     "limit": 1643.9404984848902,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "28B": {
+     "base": 26772.583586682533,
+     "limit": 53545.167173365066,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "295": {
+     "base": 1501.7372588285534,
+     "limit": 3003.474517657107,
+     "set_by": "road/ambient_dyno_drive_basic_long"
+    },
+    "2A3": {
+     "base": 156.16111983314,
+     "limit": 312.32223966628,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "2B4": {
+     "base": 309.84018871172157,
+     "limit": 619.6803774234431,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "2C1": {
+     "base": 8856.365146788014,
+     "limit": 17712.730293576027,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "2D2": {
+     "base": 211.54064759459666,
+     "limit": 423.0812951891933,
+     "set_by": "road/ambient_dyno_drive_extended_long"
+    },
+    "2D7": {
+     "base": 687.5810242728353,
+     "limit": 1375.1620485456706,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "2E1": {
+     "base": 11104.952647329113,
+     "limit": 22209.905294658227,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "2E2": {
+     "base": 3151.9084546857616,
+     "limit": 6303.816909371523,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "32D": {
+     "base": 2550.5224025871253,
+     "limit": 5101.0448051742505,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "345": {
+     "base": 5373.000000000948,
+     "limit": 10746.000000001895,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "354": {
+     "base": 724.1825479504656,
+     "limit": 1448.3650959009312,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "366": {
+     "base": 165.61554712445678,
+     "limit": 331.23109424891356,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "3C1": {
+     "base": 901.0204470045156,
+     "limit": 1802.0408940090313,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "3E4": {
+     "base": 1673.7404184414802,
+     "limit": 3347.4808368829604,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "407": {
+     "base": 61.136359560949906,
+     "limit": 122.27271912189981,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "430": {
+     "base": 366.6841362990159,
+     "limit": 733.3682725980318,
+     "set_by": "road/ambient_dyno_drive_extended_long"
+    },
+    "434": {
+     "base": 1510.292573615873,
+     "limit": 3020.585147231746,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "464": {
+     "base": 790.0586951128196,
+     "limit": 1580.1173902256392,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "497": {
+     "base": 248.05580052025496,
+     "limit": 496.1116010405099,
+     "set_by": "road/ambient_dyno_drive_extended_long"
+    },
+    "498": {
+     "base": 1897.584395631991,
+     "limit": 3795.168791263982,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "4C9": {
+     "base": 9847.451901942983,
+     "limit": 19694.903803885965,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "4CB": {
+     "base": 314.7844011063555,
+     "limit": 629.568802212711,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "4E7": {
+     "base": 779.5057140658098,
+     "limit": 1559.0114281316196,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "4FD": {
+     "base": 1526.1099169740178,
+     "limit": 3052.2198339480356,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "51B": {
+     "base": 1.7788153814305663,
+     "limit": 3.5576307628611326,
+     "set_by": "road/ambient_dyno_drive_basic_long"
+    },
+    "522": {
+     "base": 5786.872826022068,
+     "limit": 11573.745652044136,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "55C": {
+     "base": 644.7509303640919,
+     "limit": 1289.5018607281838,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "577": {
+     "base": 484.34393673584805,
+     "limit": 968.6878734716961,
+     "set_by": "road/ambient_dyno_drive_extended_long"
+    },
+    "580": {
+     "base": 2687.278642556804,
+     "limit": 5374.557285113608,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "585": {
+     "base": 1223.6362368743082,
+     "limit": 2447.2724737486164,
+     "set_by": "road/ambient_dyno_drive_extended_long"
+    },
+    "5B3": {
+     "base": 534.1433322987324,
+     "limit": 1068.2866645974648,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "5E1": {
+     "base": 1225.2615126688431,
+     "limit": 2450.5230253376862,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "636": {
+     "base": 115.3877680110946,
+     "limit": 230.7755360221892,
+     "set_by": "road/ambient_dyno_drive_basic_long"
+    },
+    "65C": {
+     "base": 109.01348012835066,
+     "limit": 218.02696025670133,
+     "set_by": "road/ambient_dyno_idle_radio_infotainment"
+    },
+    "662": {
+     "base": 3590.7766321259596,
+     "limit": 7181.553264251919,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "66C": {
+     "base": 1392.0384752714704,
+     "limit": 2784.0769505429407,
+     "set_by": "road/ambient_dyno_idle_radio_infotainment"
+    },
+    "684": {
+     "base": 998.359987592952,
+     "limit": 1996.719975185904,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "69E": {
+     "base": 525.0906735845002,
+     "limit": 1050.1813471690004,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    },
+    "6E0": {
+     "base": 1127.6203004462163,
+     "limit": 2255.2406008924327,
+     "set_by": "road/ambient_highway_street_driving_long#train"
+    },
+    "6FC": {
+     "base": 539.3504217625068,
+     "limit": 1078.7008435250136,
+     "set_by": "road/ambient_dyno_exercise_all_bits"
+    }
+   }
+  }
+ },
+ "seconds": 33.4,
+ "largest_process_memory_mb": 862.2
+}

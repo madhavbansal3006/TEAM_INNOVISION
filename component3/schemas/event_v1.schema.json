@@ -1,0 +1,913 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:circuit:component3:event:1.0-draft",
+  "title": "CIRCUIT Component 3 event (DRAFT)",
+  "description": "Draft Component 3 contract for future integration. It is NOT the final contract for the whole CIRCUIT system.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/detection_event"
+    },
+    {
+      "$ref": "#/$defs/input_fault_event"
+    },
+    {
+      "$ref": "#/$defs/health_status_event"
+    }
+  ],
+  "$defs": {
+    "uuid4": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+    },
+    "utc_time": {
+      "type": "string",
+      "description": "Computer clock time in UTC. Never used for detection.",
+      "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9][.][0-9]{6}Z$"
+    },
+    "time_us": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "nullable_time_us": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "model_profile": {
+      "type": "object",
+      "required": [
+        "profile_id",
+        "vehicle_specific",
+        "scope_note",
+        "rule_version",
+        "freeze_sha256",
+        "model_sha256"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "profile_id": {
+          "const": "road-single-vehicle-rules-v1"
+        },
+        "vehicle_specific": {
+          "const": true
+        },
+        "scope_note": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "rule_version": {
+          "const": "1.0"
+        },
+        "freeze_sha256": {
+          "const": "e35a135602583d8e3f9dddef638b87f5f006dd73ef47045ec49e89564913f60e"
+        },
+        "model_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "description": "Describes the MODEL, never the input recording."
+    },
+    "r1": {
+      "type": "object",
+      "required": [
+        "event_id",
+        "event_time_us",
+        "rule_id",
+        "rule_version",
+        "can_id",
+        "severity",
+        "evidence",
+        "alert_enabled"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9._-]{1,64}-[1-9][0-9]*$"
+        },
+        "event_time_us": {
+          "$ref": "#/$defs/time_us"
+        },
+        "rule_id": {
+          "const": "R1"
+        },
+        "rule_version": {
+          "const": "1.0"
+        },
+        "can_id": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2047
+        },
+        "severity": {
+          "const": "high"
+        },
+        "evidence": {
+          "type": "object",
+          "required": [
+            "measured"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "measured": {
+              "const": "unknown ID"
+            }
+          }
+        },
+        "alert_enabled": {
+          "const": true
+        }
+      }
+    },
+    "r2": {
+      "type": "object",
+      "required": [
+        "event_id",
+        "event_time_us",
+        "rule_id",
+        "rule_version",
+        "can_id",
+        "severity",
+        "evidence",
+        "alert_enabled"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9._-]{1,64}-[1-9][0-9]*$"
+        },
+        "event_time_us": {
+          "$ref": "#/$defs/time_us"
+        },
+        "rule_id": {
+          "const": "R2"
+        },
+        "rule_version": {
+          "const": "1.0"
+        },
+        "can_id": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2047
+        },
+        "severity": {
+          "const": "high"
+        },
+        "evidence": {
+          "type": "object",
+          "required": [
+            "measured",
+            "limit",
+            "window_us"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "measured": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "limit": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "window_us": {
+              "const": 1000000
+            }
+          }
+        },
+        "alert_enabled": {
+          "const": true
+        }
+      }
+    },
+    "r3": {
+      "type": "object",
+      "required": [
+        "event_id",
+        "event_time_us",
+        "rule_id",
+        "rule_version",
+        "can_id",
+        "severity",
+        "evidence",
+        "alert_enabled"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9._-]{1,64}-[1-9][0-9]*$"
+        },
+        "event_time_us": {
+          "$ref": "#/$defs/time_us"
+        },
+        "rule_id": {
+          "const": "R3"
+        },
+        "rule_version": {
+          "const": "1.0"
+        },
+        "can_id": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2047
+        },
+        "severity": {
+          "const": "medium"
+        },
+        "evidence": {
+          "type": "object",
+          "required": [
+            "measured",
+            "limit",
+            "messages"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "measured": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "limit": {
+              "type": "number",
+              "minimum": 0
+            },
+            "messages": {
+              "const": 6
+            }
+          }
+        },
+        "alert_enabled": {
+          "const": false
+        }
+      }
+    },
+    "r4": {
+      "type": "object",
+      "required": [
+        "event_id",
+        "event_time_us",
+        "rule_id",
+        "rule_version",
+        "can_id",
+        "severity",
+        "evidence",
+        "alert_enabled"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9._-]{1,64}-[1-9][0-9]*$"
+        },
+        "event_time_us": {
+          "$ref": "#/$defs/time_us"
+        },
+        "rule_id": {
+          "const": "R4"
+        },
+        "rule_version": {
+          "const": "1.0"
+        },
+        "can_id": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2047
+        },
+        "severity": {
+          "const": "medium"
+        },
+        "evidence": {
+          "type": "object",
+          "required": [
+            "measured",
+            "limit",
+            "messages",
+            "changed_bits"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "measured": {
+              "type": "integer",
+              "minimum": 3,
+              "maximum": 5
+            },
+            "limit": {
+              "const": 3
+            },
+            "messages": {
+              "const": 5
+            },
+            "changed_bits": {
+              "type": "string",
+              "pattern": "^([0-9A-F]{2}){1,8}$"
+            }
+          }
+        },
+        "alert_enabled": {
+          "const": false
+        }
+      }
+    },
+    "r6": {
+      "type": "object",
+      "required": [
+        "event_id",
+        "event_time_us",
+        "rule_id",
+        "rule_version",
+        "can_id",
+        "severity",
+        "evidence",
+        "alert_enabled"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9._-]{1,64}-[1-9][0-9]*$"
+        },
+        "event_time_us": {
+          "$ref": "#/$defs/time_us"
+        },
+        "rule_id": {
+          "const": "R6"
+        },
+        "rule_version": {
+          "const": "1.0"
+        },
+        "can_id": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2047
+        },
+        "severity": {
+          "const": "info"
+        },
+        "evidence": {
+          "type": "object",
+          "required": [
+            "measured",
+            "window_us"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "measured": {
+              "const": 0
+            },
+            "window_us": {
+              "const": 1000000
+            }
+          }
+        },
+        "alert_enabled": {
+          "const": false
+        }
+      }
+    },
+    "detection_event": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "event_type",
+        "event_id",
+        "run_id",
+        "sequence",
+        "emitted_time",
+        "model_profile",
+        "alert_sent_time",
+        "detection"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0-draft"
+        },
+        "event_type": {
+          "const": "detection"
+        },
+        "event_id": {
+          "$ref": "#/$defs/uuid4"
+        },
+        "run_id": {
+          "$ref": "#/$defs/uuid4"
+        },
+        "sequence": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "emitted_time": {
+          "$ref": "#/$defs/utc_time"
+        },
+        "model_profile": {
+          "$ref": "#/$defs/model_profile"
+        },
+        "alert_sent_time": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "When the wrapper returned an alert. Null for information-only results."
+        },
+        "detection": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/r1"
+            },
+            {
+              "$ref": "#/$defs/r2"
+            },
+            {
+              "$ref": "#/$defs/r3"
+            },
+            {
+              "$ref": "#/$defs/r4"
+            },
+            {
+              "$ref": "#/$defs/r6"
+            }
+          ]
+        }
+      },
+      "if": {
+        "type": "object",
+        "required": [
+          "detection"
+        ],
+        "properties": {
+          "detection": {
+            "type": "object",
+            "required": [
+              "alert_enabled"
+            ],
+            "properties": {
+              "alert_enabled": {
+                "const": true
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "alert_sent_time": {
+            "$ref": "#/$defs/utc_time"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "alert_sent_time": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    "input_fault_event": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "event_type",
+        "event_id",
+        "run_id",
+        "sequence",
+        "emitted_time",
+        "model_profile",
+        "fault"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0-draft"
+        },
+        "event_type": {
+          "const": "input_fault"
+        },
+        "event_id": {
+          "$ref": "#/$defs/uuid4"
+        },
+        "run_id": {
+          "$ref": "#/$defs/uuid4"
+        },
+        "sequence": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "emitted_time": {
+          "$ref": "#/$defs/utc_time"
+        },
+        "model_profile": {
+          "$ref": "#/$defs/model_profile"
+        },
+        "fault": {
+          "type": "object",
+          "required": [
+            "code",
+            "message",
+            "field",
+            "observed",
+            "message_number",
+            "message_time_us",
+            "last_accepted_time_us",
+            "passed_to_detector",
+            "security_assessment"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "enum": [
+                "INVALID_MESSAGE_STRUCTURE",
+                "UNSUPPORTED_DATA_TYPE",
+                "UNSUPPORTED_EXTENDED_FRAME",
+                "UNSUPPORTED_FRAME_TYPE",
+                "NEGATIVE_CAN_ID",
+                "CAN_ID_OUT_OF_RANGE",
+                "INVALID_DLC",
+                "PAYLOAD_TOO_LARGE",
+                "PAYLOAD_DLC_MISMATCH",
+                "INVALID_TIMESTAMP_TYPE",
+                "NON_FINITE_TIMESTAMP",
+                "TIMESTAMP_OUT_OF_RANGE",
+                "TIMESTAMP_BACKWARDS",
+                "TIMESTAMP_JUMP"
+              ]
+            },
+            "message": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 300
+            },
+            "field": {
+              "enum": [
+                null,
+                "timestamp_us",
+                "can_id",
+                "dlc",
+                "payload",
+                "frame_type"
+              ]
+            },
+            "observed": {
+              "type": "string",
+              "maxLength": 100
+            },
+            "message_number": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "message_time_us": {
+              "$ref": "#/$defs/nullable_time_us"
+            },
+            "last_accepted_time_us": {
+              "$ref": "#/$defs/nullable_time_us"
+            },
+            "passed_to_detector": {
+              "const": false
+            },
+            "security_assessment": {
+              "const": "not_assessed"
+            }
+          }
+        }
+      }
+    },
+    "health_status_event": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "event_type",
+        "event_id",
+        "run_id",
+        "sequence",
+        "emitted_time",
+        "model_profile",
+        "health"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0-draft"
+        },
+        "event_type": {
+          "const": "health_status"
+        },
+        "event_id": {
+          "$ref": "#/$defs/uuid4"
+        },
+        "run_id": {
+          "$ref": "#/$defs/uuid4"
+        },
+        "sequence": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "emitted_time": {
+          "$ref": "#/$defs/utc_time"
+        },
+        "model_profile": {
+          "$ref": "#/$defs/model_profile"
+        },
+        "health": {
+          "type": "object",
+          "required": [
+            "status",
+            "reason_code",
+            "message",
+            "recommended_action",
+            "last_accepted_time_us",
+            "active_rules",
+            "informational_rules",
+            "disabled_rules",
+            "ml_enabled",
+            "counters"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "status": {
+              "enum": [
+                "active",
+                "suspended",
+                "failed",
+                "stopped"
+              ]
+            },
+            "reason_code": {
+              "enum": [
+                "NORMAL",
+                "TIMESTAMP_JUMP",
+                "REPEATED_BACKWARDS_TIME",
+                "TIMELINE_RESUMED",
+                "DETECTOR_ERROR",
+                "RUN_FINISHED"
+              ]
+            },
+            "message": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 300
+            },
+            "recommended_action": {
+              "enum": [
+                "none",
+                "check_time_source",
+                "start_new_run"
+              ]
+            },
+            "last_accepted_time_us": {
+              "$ref": "#/$defs/nullable_time_us"
+            },
+            "active_rules": {
+              "const": [
+                "R1",
+                "R2"
+              ]
+            },
+            "informational_rules": {
+              "const": [
+                "R3",
+                "R4",
+                "R6"
+              ]
+            },
+            "disabled_rules": {
+              "const": [
+                "R5"
+              ]
+            },
+            "ml_enabled": {
+              "const": false
+            },
+            "counters": {
+              "type": "object",
+              "required": [
+                "messages_received",
+                "messages_accepted",
+                "messages_rejected",
+                "detector_errors",
+                "detection_events",
+                "alert_events",
+                "input_faults"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "messages_received": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "messages_accepted": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "messages_rejected": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "detector_errors": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "detection_events": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "alert_events": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "input_faults": {
+                  "type": "object",
+                  "required": [
+                    "INVALID_MESSAGE_STRUCTURE",
+                    "UNSUPPORTED_DATA_TYPE",
+                    "UNSUPPORTED_EXTENDED_FRAME",
+                    "UNSUPPORTED_FRAME_TYPE",
+                    "NEGATIVE_CAN_ID",
+                    "CAN_ID_OUT_OF_RANGE",
+                    "INVALID_DLC",
+                    "PAYLOAD_TOO_LARGE",
+                    "PAYLOAD_DLC_MISMATCH",
+                    "INVALID_TIMESTAMP_TYPE",
+                    "NON_FINITE_TIMESTAMP",
+                    "TIMESTAMP_OUT_OF_RANGE",
+                    "TIMESTAMP_BACKWARDS",
+                    "TIMESTAMP_JUMP"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "INVALID_MESSAGE_STRUCTURE": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "UNSUPPORTED_DATA_TYPE": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "UNSUPPORTED_EXTENDED_FRAME": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "UNSUPPORTED_FRAME_TYPE": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "NEGATIVE_CAN_ID": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "CAN_ID_OUT_OF_RANGE": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "INVALID_DLC": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "PAYLOAD_TOO_LARGE": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "PAYLOAD_DLC_MISMATCH": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "INVALID_TIMESTAMP_TYPE": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "NON_FINITE_TIMESTAMP": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "TIMESTAMP_OUT_OF_RANGE": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "TIMESTAMP_BACKWARDS": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "TIMESTAMP_JUMP": {
+                      "type": "integer",
+                      "minimum": 0
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "type": "object",
+                "required": [
+                  "status"
+                ],
+                "properties": {
+                  "status": {
+                    "const": "active"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "reason_code": {
+                    "enum": [
+                      "NORMAL",
+                      "TIMELINE_RESUMED"
+                    ]
+                  },
+                  "recommended_action": {
+                    "const": "none"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "type": "object",
+                "required": [
+                  "status"
+                ],
+                "properties": {
+                  "status": {
+                    "const": "suspended"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "reason_code": {
+                    "enum": [
+                      "TIMESTAMP_JUMP",
+                      "REPEATED_BACKWARDS_TIME"
+                    ]
+                  },
+                  "recommended_action": {
+                    "const": "check_time_source"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "type": "object",
+                "required": [
+                  "status"
+                ],
+                "properties": {
+                  "status": {
+                    "const": "failed"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "reason_code": {
+                    "enum": [
+                      "DETECTOR_ERROR"
+                    ]
+                  },
+                  "recommended_action": {
+                    "const": "start_new_run"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "type": "object",
+                "required": [
+                  "status"
+                ],
+                "properties": {
+                  "status": {
+                    "const": "stopped"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "reason_code": {
+                    "enum": [
+                      "RUN_FINISHED"
+                    ]
+                  },
+                  "recommended_action": {
+                    "const": "start_new_run"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "runtime-1.0-draft",
+  "event_type": "runtime_status",
+  "event_id": "521d8367-beb7-4eb7-873f-422034f6e206",
+  "run_id": "391e0ba8-1f04-4beb-9509-c2e54cf5e58b",
+  "runtime_sequence": 2,
+  "emitted_time": "2026-11-30T12:13:00.615479Z",
+  "model_profile": {
+    "profile_id": "road-single-vehicle-rules-v1",
+    "vehicle_specific": true,
+    "scope_note": "Learned from one vehicle in the ROAD dataset. Not valid for other vehicles without separate training and testing.",
+    "rule_version": "1.0",
+    "freeze_sha256": "e35a135602583d8e3f9dddef638b87f5f006dd73ef47045ec49e89564913f60e",
+    "model_sha256": "754b025e7719cc3db6305cabde102c1e0095ec7d81ceb507ae49f703e2b4db67"
+  },
+  "runtime": {
+    "code": "NO_INPUT",
+    "message": "No input has arrived for the set time. Nothing was analysed during this time. The cause is unknown.",
+    "input_kind": "live",
+    "security_assessment": "not_assessed",
+    "silence_ms": 210,
+    "end_reason": null,
+    "counters": {
+      "items_received": 0,
+      "malformed_inputs": 0,
+      "input_dropped": 0,
+      "events_produced": 1,
+      "events_logged": 0,
+      "events_not_logged": 0,
+      "events_delivered": 1,
+      "events_not_delivered": 0
+    }
+  }
+}

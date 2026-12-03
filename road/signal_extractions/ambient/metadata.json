@@ -1,0 +1,62 @@
+{
+    "ambient_dyno_drive_basic_long":{
+        "description":"basic drive activities (e.g., drive; accelerate; decelerate; reverse; ect.)",
+        "elapsed_sec":1250.943529,
+        "on_dyno":true
+    },
+    "ambient_dyno_drive_basic_short":{
+        "description":"basic drive activities (e.g., drive; accelerate; decelerate; reverse; ect.)",
+        "elapsed_sec":444.75061,
+        "on_dyno":true
+    },
+    "ambient_dyno_drive_benign_anomaly":{
+        "description":"driving while trying to cause benign anomalies (e.g., unbuckle seatbelt/open door while driving, etc.); idle; accelerate/decelerate/coast. (Note: brief gap w no CAN data at ~150s)",
+        "elapsed_sec":456.455964,
+        "on_dyno":true
+    },
+    "ambient_dyno_drive_extended_long":{
+        "description":"basic driving activities (e.g., reverse; drive; accel; brake; ect.) and more complex/one-off activities (e.g., key lock/unlock; door open/close; cruise control; infotainment/steering wheel button presses; turn signals; lights; ect.)",
+        "elapsed_sec":657.876345,
+        "on_dyno":true
+    },
+    "ambient_dyno_drive_extended_short":{
+        "description":"basic driving activities (e.g., reverse; drive; accel; brake; ect.) and more complex/one-off activities (e.g., key lock/unlock; door open/close; cruise control; infotainment/steering wheel button presses; turn signals; lights; ect.)",
+        "elapsed_sec":359.809907,
+        "on_dyno":true
+    },
+    "ambient_dyno_drive_radio_infotainment":{
+        "description":"playing with radio and infotainment unit while idling and driving",
+        "elapsed_sec":390.45563,
+        "on_dyno":true
+    },
+    "ambient_dyno_drive_winter":{
+        "description":"driving and accelerating in colder conditions (Note: this is the only ambient capture that was during a colder month)",
+        "elapsed_sec":47.730522,
+        "on_dyno":true
+    },
+    "ambient_dyno_exercise_all_bits":{
+        "description":"trying to exercise full range of all signals (e.g., very fast acceleration/deceleration, push all buttons, etc.)",
+        "elapsed_sec":2172.804312,
+        "on_dyno":true
+    },
+    "ambient_dyno_idle_radio_infotainment":{
+        "description":"playing with radio and infotainment unit during while idling",
+        "elapsed_sec":660.784025,
+        "on_dyno":true
+    },
+    "ambient_dyno_reverse":{
+        "description":"basic reverse activities (e.g., in reverse: accelerate; decelerate; coast; ect.)",
+        "elapsed_sec":51.434144,
+        "on_dyno":true
+    },
+    "ambient_highway_street_driving_diagnostics":{
+        "description":"drive in parking lots, city streets and highways. (Note: original capture had diagnostic queries/responses, but these were removed in obfuscation)",
+        "elapsed_sec":469.941703,
+        "on_dyno":false
+    },
+    "ambient_highway_street_driving_long":{
+        "description":"drive in parking lots, city streets and highways.",
+        "elapsed_sec":3764.317591,
+        "on_dyno":false
+    }
+}

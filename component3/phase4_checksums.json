@@ -1,0 +1,28 @@
+{
+ "note": "SHA-256 of the 17 Phase 4 files, including the first full benchmark results. Earlier files are listed in phase1_checksums.json to phase3_checksums.json. The user approved one change during Phase 5: the privacy tests in tests_phase4/test_p4_benchmark.py gave false alarms for ordinary folder names and usernames. No benchmark code or results changed.",
+ "files": {
+  "benchmark.py": "676d0eebf292ea1453b785f2c0c3c3c83972a879ad886c61345ba550c4c1c639",
+  "component3_bench/__init__.py": "c10c870848b1814e0a4dcd263991c4785b8ca92f8d3e84128e344365eb120321",
+  "component3_bench/environment.py": "60fed1d83b993cc1edda466d697c94f66b9dd93fa7033f3a2940a215ec07eeb7",
+  "component3_bench/measure.py": "a0599ecfa9f30f30724098044c4d86f4f46828ff091dc45aba2dc22432fb5298",
+  "component3_bench/processes.py": "1c67800b157814b759cc4b3343f44f75dc096629ffeb6119a48310b4e1816cab",
+  "component3_bench/report.py": "82bfeb127ead3c9a6e2c09d28116ba3b7670d3c3b2d22b297937088de7beb67a",
+  "component3_bench/stats.py": "3ca0559b90ff125367210eaa8330ce846a2015b27f3ff7eb8754935dfccc35d2",
+  "component3_bench/traffic.py": "3e9c9a67d09d868ade3b7afd51a8224b916734c9349bd0234156a7edca68c444",
+  "docs/benchmark_results_v1.md": "9a1f0ef8ff2061662d41513a2703e3e7957a011d4ee35bee0cc58dcaed9f2fa2",
+  "docs/benchmarks_v1.md": "a0d3b3532379603d0dfde1b35fc4a7cfc4372714e14d788ea0601116e40b7cd8",
+  "output/benchmarks/benchmark-20261130T130003Z-545b7d1b.json": "0f1a81de884a16a7d742f85ef8a02dcaeec216e7de1ad1b93fdb2647d347c4ab",
+  "output/benchmarks/benchmark-20261130T130003Z-545b7d1b.md": "e54f0e7ce914261a46d5cdc8c2ae42a2317c70625424f53e26bb53e8eb897b74",
+  "phase3_checksums.json": "870ea20d44286a8c77a11e451f0d1421aa8dd6dd544b74d6d9df988b147fc94d",
+  "tests_phase4/guarded_benchmark.py": "251c56acb76103fd0ac9d164b9eb5c0c914f07af7285ffde3c5bf8a2fd4fc71b",
+  "tests_phase4/p4_helpers.py": "794d7a03f48ea85a73593783ceed6d10c6a36b510938fdf710cae037b6d82fb6",
+  "tests_phase4/test_p4_benchmark.py": "ae48837fe5a448d657e06d17f501c92e38d1160787f5ef7be813c738193ce9c3",
+  "verify_phase4.py": "ca2b9633e788d437061214b966595cbe38de65699491c196f6391dad9e992f77"
+ },
+ "changed_with_approval": {
+  "tests_phase4/test_p4_benchmark.py": {
+   "sha256_approved_in_phase_4": "5eada3459f97d1033c54bdeaf1b0d44ff4f46c5e97a75881a73ae8adeb32ff52",
+   "reason": "Fixed false alarms in the privacy tests, and added tests that real leaks are found."
+  }
+ }
+}

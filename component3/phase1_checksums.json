@@ -1,0 +1,22 @@
+{
+ "note": "SHA-256 of the 17 files approved at the end of Phase 1.",
+ "files": {
+  "circuit_component3/__init__.py": "456c5e3582737e44c333ed2d73832ce9ac9e57c33fd640614f4734f695227582",
+  "circuit_component3/events.py": "df0d3de093a711403992b3404b36bfa26cb1293111118c2274f7d05ff849cd51",
+  "circuit_component3/loader.py": "aa70d3f2e5fccb367c154352def4a2610943b9e1854897d92283b8e362405f13",
+  "circuit_component3/safe_engine.py": "6e10558748afc19490358eed5ee26e5db10c30fd2403862918edcfffc99e3756",
+  "circuit_component3/schema_check.py": "15a617b0a93999f62f0a82ee4b72650e0fa91e7cc4a4a73c6426d5e2c4c0911a",
+  "circuit_component3/validation.py": "238b1e0a9562f703ea4a16e5cbe8b3155044dd10a9dafc5d998dff75f030bc2c",
+  "docs/event_schema_v1.md": "ef17cbd7d7b561549e5de821de717654e072d6f47a386389adb8cd7534609a3e",
+  "docs/input_policy_v1.md": "c321caed054e8efd2c4abb5798860d59072daabf02dc411bd2ade886bc1d3083",
+  "examples/detection_event.json": "ca47320fa902c17906d0c20f83e3cf3ea94c7193dfd9aa8e6b66f345c4e80e92",
+  "examples/health_status_event.json": "260c974779051320abd3f66145f4885dfca11bbc2451d995dfcd19fb782b62ad",
+  "examples/input_fault_event.json": "3257084ee9b9841afac5aa3b1d16b3c1e092192de818b81d3cb3b3df4a97ab5b",
+  "schemas/event_v1.schema.json": "3581f9d42d31422929c7002d84bc2d34a98e65c779f84feb43d67ce578a41816",
+  "tests/helpers.py": "e4346e531a48f20cba21210cdd2a5712c7ad7ab17573779c1ff074dffe187802",
+  "tests/test_events.py": "b944d274a662e130532c0dbd9f5dda1268a7d35eb93e0e09c4e5e1b0327cfa42",
+  "tests/test_loader.py": "fbdcad489e68c9b73a026351cede15baa8a9c8e7230a6aec250cffae8fd1c2fa",
+  "tests/test_safe_engine.py": "ae718fac03c04678725489c60ed2dad78241e9a58aaee1ad9a81b9ad1c732994",
+  "verify_phase1.py": "f7115275744d43f0d3471b5802917112ed3931f8f2c08c73a3972b0283a022b8"
+ }
+}

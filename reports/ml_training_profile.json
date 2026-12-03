@@ -1,0 +1,1303 @@
+{
+ "train_entries": [
+  "road/ambient_dyno_drive_basic_long",
+  "road/ambient_dyno_drive_extended_long",
+  "road/ambient_dyno_idle_radio_infotainment",
+  "road/ambient_dyno_exercise_all_bits",
+  "road/ambient_highway_street_driving_long#train"
+ ],
+ "held_out_folds": {
+  "road/ambient_dyno_drive_basic_long": {
+   "range_seconds": 1250.9,
+   "messages": 2802432,
+   "ids_with_any_new_bit_change": 6,
+   "messages_with_new_bit_change": 2514
+  },
+  "road/ambient_dyno_drive_extended_long": {
+   "range_seconds": 657.9,
+   "messages": 1335049,
+   "ids_with_any_new_bit_change": 5,
+   "messages_with_new_bit_change": 1605
+  },
+  "road/ambient_dyno_idle_radio_infotainment": {
+   "range_seconds": 660.8,
+   "messages": 1473098,
+   "ids_with_any_new_bit_change": 3,
+   "messages_with_new_bit_change": 1989
+  },
+  "road/ambient_dyno_exercise_all_bits": {
+   "range_seconds": 2172.8,
+   "messages": 4136020,
+   "ids_with_any_new_bit_change": 36,
+   "messages_with_new_bit_change": 83071
+  },
+  "road/ambient_highway_street_driving_long#train": {
+   "range_seconds": 2951.3,
+   "messages": 6444308,
+   "ids_with_any_new_bit_change": 33,
+   "messages_with_new_bit_change": 321607
+  }
+ },
+ "per_id": {
+  "006": {
+   "messages": 7519,
+   "changing_bits": 4,
+   "repeated_payload_fraction": 0.9995,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.005758,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "00E": {
+   "messages": 713306,
+   "changing_bits": 24,
+   "repeated_payload_fraction": 0.179,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "025": {
+   "messages": 8646,
+   "changing_bits": 28,
+   "repeated_payload_fraction": 0.8644,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.034557,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "033": {
+   "messages": 706233,
+   "changing_bits": 59,
+   "repeated_payload_fraction": 0.0063,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "03A": {
+   "messages": 14250,
+   "changing_bits": 10,
+   "repeated_payload_fraction": 0.9407,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "03C": {
+   "messages": 75828,
+   "changing_bits": 7,
+   "repeated_payload_fraction": 0.6853,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "03D": {
+   "messages": 71171,
+   "changing_bits": 23,
+   "repeated_payload_fraction": 0.4744,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.003997,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "041": {
+   "messages": 7591,
+   "changing_bits": 6,
+   "repeated_payload_fraction": 0.9982,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.003026,
+    "road/ambient_dyno_exercise_all_bits": 0.035365,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "075": {
+   "messages": 14252,
+   "changing_bits": 34,
+   "repeated_payload_fraction": 0.5648,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "0A7": {
+   "messages": 712129,
+   "changing_bits": 37,
+   "repeated_payload_fraction": 0.3884,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "0BA": {
+   "messages": 189537,
+   "changing_bits": 39,
+   "repeated_payload_fraction": 0.6884,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.619694,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "0C0": {
+   "messages": 352974,
+   "changing_bits": 3,
+   "repeated_payload_fraction": 0.9998,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.051771,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "0CC": {
+   "messages": 7580,
+   "changing_bits": 41,
+   "repeated_payload_fraction": 0.8903,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "0D0": {
+   "messages": 706334,
+   "changing_bits": 47,
+   "repeated_payload_fraction": 0.0154,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "0D7": {
+   "messages": 71213,
+   "changing_bits": 20,
+   "repeated_payload_fraction": 0.9473,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.218332
+   }
+  },
+  "0F1": {
+   "messages": 15172,
+   "changing_bits": 36,
+   "repeated_payload_fraction": 0.9821,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 1.0
+   }
+  },
+  "0F4": {
+   "messages": 69563,
+   "changing_bits": 7,
+   "repeated_payload_fraction": 0.9994,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "0F8": {
+   "messages": 7528,
+   "changing_bits": 8,
+   "repeated_payload_fraction": 0.9995,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.005755,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "0FD": {
+   "messages": 7585,
+   "changing_bits": 2,
+   "repeated_payload_fraction": 0.9967,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "107": {
+   "messages": 379060,
+   "changing_bits": 43,
+   "repeated_payload_fraction": 0.9999,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 9.1e-05,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.000197,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "125": {
+   "messages": 696688,
+   "changing_bits": 40,
+   "repeated_payload_fraction": 0.0,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.137475
+   }
+  },
+  "12C": {
+   "messages": 7509,
+   "changing_bits": 52,
+   "repeated_payload_fraction": 0.6312,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 1.0
+   }
+  },
+  "130": {
+   "messages": 71306,
+   "changing_bits": 7,
+   "repeated_payload_fraction": 0.9963,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "153": {
+   "messages": 353300,
+   "changing_bits": 21,
+   "repeated_payload_fraction": 0.997,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.126519
+   }
+  },
+  "162": {
+   "messages": 356114,
+   "changing_bits": 53,
+   "repeated_payload_fraction": 0.6791,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "193": {
+   "messages": 376029,
+   "changing_bits": 16,
+   "repeated_payload_fraction": 0.852,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.14022
+   }
+  },
+  "19C": {
+   "messages": 353138,
+   "changing_bits": 38,
+   "repeated_payload_fraction": 0.0046,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "1A4": {
+   "messages": 7644,
+   "changing_bits": 16,
+   "repeated_payload_fraction": 0.9794,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "1AA": {
+   "messages": 7530,
+   "changing_bits": 6,
+   "repeated_payload_fraction": 0.9992,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.006229,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "1C4": {
+   "messages": 30324,
+   "changing_bits": 21,
+   "repeated_payload_fraction": 0.0,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "1CA": {
+   "messages": 71201,
+   "changing_bits": 30,
+   "repeated_payload_fraction": 0.9509,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "1D6": {
+   "messages": 75959,
+   "changing_bits": 25,
+   "repeated_payload_fraction": 0.0107,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.002429,
+    "road/ambient_dyno_exercise_all_bits": 0.479852,
+    "road/ambient_highway_street_driving_long#train": 0.920502
+   }
+  },
+  "1E5": {
+   "messages": 7584,
+   "changing_bits": 0,
+   "repeated_payload_fraction": 1.0,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "207": {
+   "messages": 76002,
+   "changing_bits": 30,
+   "repeated_payload_fraction": 0.785,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "20E": {
+   "messages": 376016,
+   "changing_bits": 46,
+   "repeated_payload_fraction": 0.2149,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "21D": {
+   "messages": 7702,
+   "changing_bits": 18,
+   "repeated_payload_fraction": 0.9761,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.009585,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "230": {
+   "messages": 375986,
+   "changing_bits": 41,
+   "repeated_payload_fraction": 0.0,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.018012
+   }
+  },
+  "239": {
+   "messages": 71197,
+   "changing_bits": 29,
+   "repeated_payload_fraction": 0.3677,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.005596,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.053341
+   }
+  },
+  "26E": {
+   "messages": 74607,
+   "changing_bits": 38,
+   "repeated_payload_fraction": 0.9069,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.005389,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.00846,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "273": {
+   "messages": 7586,
+   "changing_bits": 1,
+   "repeated_payload_fraction": 0.9997,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.000934,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "274": {
+   "messages": 353010,
+   "changing_bits": 52,
+   "repeated_payload_fraction": 0.0047,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.001951,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "277": {
+   "messages": 4755,
+   "changing_bits": 20,
+   "repeated_payload_fraction": 0.5545,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 1.0
+   }
+  },
+  "280": {
+   "messages": 34966,
+   "changing_bits": 13,
+   "repeated_payload_fraction": 0.9955,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.003367,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "28B": {
+   "messages": 356173,
+   "changing_bits": 4,
+   "repeated_payload_fraction": 1.0,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "295": {
+   "messages": 235500,
+   "changing_bits": 4,
+   "repeated_payload_fraction": 0.9996,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.051758,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "297": {
+   "messages": 16156,
+   "changing_bits": 40,
+   "repeated_payload_fraction": 0.9365,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.280535,
+    "road/ambient_highway_street_driving_long#train": 1.0
+   }
+  },
+  "2A3": {
+   "messages": 71218,
+   "changing_bits": 42,
+   "repeated_payload_fraction": 0.2164,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.005596,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.244685
+   }
+  },
+  "2A4": {
+   "messages": 30316,
+   "changing_bits": 15,
+   "repeated_payload_fraction": 0.0003,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "2AB": {
+   "messages": 7511,
+   "changing_bits": 38,
+   "repeated_payload_fraction": 0.6343,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 1.0
+   }
+  },
+  "2B4": {
+   "messages": 81468,
+   "changing_bits": 32,
+   "repeated_payload_fraction": 0.912,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.136688,
+    "road/ambient_highway_street_driving_long#train": 1.0
+   }
+  },
+  "2B7": {
+   "messages": 7536,
+   "changing_bits": 3,
+   "repeated_payload_fraction": 0.9987,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.003333,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "2C1": {
+   "messages": 66376,
+   "changing_bits": 51,
+   "repeated_payload_fraction": 0.0,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.367753
+   }
+  },
+  "2D2": {
+   "messages": 71225,
+   "changing_bits": 34,
+   "repeated_payload_fraction": 0.001,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.031497,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.605244
+   }
+  },
+  "2D7": {
+   "messages": 70593,
+   "changing_bits": 12,
+   "repeated_payload_fraction": 0.9565,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "2E1": {
+   "messages": 356256,
+   "changing_bits": 43,
+   "repeated_payload_fraction": 0.9999,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "2E2": {
+   "messages": 71328,
+   "changing_bits": 28,
+   "repeated_payload_fraction": 0.9905,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.105556,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "30A": {
+   "messages": 14719,
+   "changing_bits": 31,
+   "repeated_payload_fraction": 0.5134,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.119929,
+    "road/ambient_highway_street_driving_long#train": 0.361203
+   }
+  },
+  "32D": {
+   "messages": 151602,
+   "changing_bits": 14,
+   "repeated_payload_fraction": 0.9997,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.276527,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "345": {
+   "messages": 71324,
+   "changing_bits": 17,
+   "repeated_payload_fraction": 0.9999,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.00017,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "354": {
+   "messages": 712483,
+   "changing_bits": 37,
+   "repeated_payload_fraction": 0.3743,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.025839,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "366": {
+   "messages": 375990,
+   "changing_bits": 36,
+   "repeated_payload_fraction": 0.5444,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.005786,
+    "road/ambient_highway_street_driving_long#train": 0.000195
+   }
+  },
+  "371": {
+   "messages": 7638,
+   "changing_bits": 13,
+   "repeated_payload_fraction": 0.9927,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.008724,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "3A2": {
+   "messages": 4756,
+   "changing_bits": 19,
+   "repeated_payload_fraction": 0.9739,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 1.0
+   }
+  },
+  "3B9": {
+   "messages": 7522,
+   "changing_bits": 22,
+   "repeated_payload_fraction": 0.4276,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.111379,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "3C1": {
+   "messages": 278730,
+   "changing_bits": 35,
+   "repeated_payload_fraction": 0.0,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.145675
+   }
+  },
+  "3E4": {
+   "messages": 70528,
+   "changing_bits": 16,
+   "repeated_payload_fraction": 0.9028,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.014312,
+    "road/ambient_highway_street_driving_long#train": 0.262855
+   }
+  },
+  "407": {
+   "messages": 71210,
+   "changing_bits": 57,
+   "repeated_payload_fraction": 0.4648,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.127047,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "419": {
+   "messages": 14901,
+   "changing_bits": 15,
+   "repeated_payload_fraction": 0.4965,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.003165,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "430": {
+   "messages": 71319,
+   "changing_bits": 39,
+   "repeated_payload_fraction": 0.7142,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.144536,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 1.0
+   }
+  },
+  "434": {
+   "messages": 375972,
+   "changing_bits": 46,
+   "repeated_payload_fraction": 0.0,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "464": {
+   "messages": 75216,
+   "changing_bits": 19,
+   "repeated_payload_fraction": 0.0,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.000239,
+    "road/ambient_highway_street_driving_long#train": 0.000243
+   }
+  },
+  "497": {
+   "messages": 71195,
+   "changing_bits": 9,
+   "repeated_payload_fraction": 0.9961,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.155265
+   }
+  },
+  "498": {
+   "messages": 375996,
+   "changing_bits": 50,
+   "repeated_payload_fraction": 0.0,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "4C9": {
+   "messages": 75867,
+   "changing_bits": 20,
+   "repeated_payload_fraction": 0.3716,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.04641
+   }
+  },
+  "4CB": {
+   "messages": 34845,
+   "changing_bits": 3,
+   "repeated_payload_fraction": 0.9991,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "4E7": {
+   "messages": 70650,
+   "changing_bits": 14,
+   "repeated_payload_fraction": 0.9492,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "4EE": {
+   "messages": 7116,
+   "changing_bits": 38,
+   "repeated_payload_fraction": 0.9016,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.921635,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "4FD": {
+   "messages": 142449,
+   "changing_bits": 46,
+   "repeated_payload_fraction": 0.0595,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 5.2e-05
+   }
+  },
+  "51B": {
+   "messages": 37912,
+   "changing_bits": 51,
+   "repeated_payload_fraction": 0.0001,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "522": {
+   "messages": 376001,
+   "changing_bits": 38,
+   "repeated_payload_fraction": 0.0,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "533": {
+   "messages": 14088,
+   "changing_bits": 4,
+   "repeated_payload_fraction": 0.4674,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "55C": {
+   "messages": 47483,
+   "changing_bits": 33,
+   "repeated_payload_fraction": 0.9478,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 8.6e-05,
+    "road/ambient_highway_street_driving_long#train": 0.920937
+   }
+  },
+  "576": {
+   "messages": 7534,
+   "changing_bits": 32,
+   "repeated_payload_fraction": 0.9981,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "577": {
+   "messages": 141114,
+   "changing_bits": 9,
+   "repeated_payload_fraction": 0.9397,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "580": {
+   "messages": 375979,
+   "changing_bits": 28,
+   "repeated_payload_fraction": 0.0,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "585": {
+   "messages": 75464,
+   "changing_bits": 16,
+   "repeated_payload_fraction": 0.9967,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.001804,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "5AF": {
+   "messages": 8271,
+   "changing_bits": 21,
+   "repeated_payload_fraction": 0.9145,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.052242,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "5B3": {
+   "messages": 75088,
+   "changing_bits": 8,
+   "repeated_payload_fraction": 0.9997,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.04473,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "5E1": {
+   "messages": 712423,
+   "changing_bits": 31,
+   "repeated_payload_fraction": 0.5807,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "5E8": {
+   "messages": 7128,
+   "changing_bits": 25,
+   "repeated_payload_fraction": 0.9836,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 1.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.998294,
+    "road/ambient_highway_street_driving_long#train": 1.0
+   }
+  },
+  "5FD": {
+   "messages": 8391,
+   "changing_bits": 8,
+   "repeated_payload_fraction": 0.9013,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "618": {
+   "messages": 7134,
+   "changing_bits": 2,
+   "repeated_payload_fraction": 0.999,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "636": {
+   "messages": 70602,
+   "changing_bits": 36,
+   "repeated_payload_fraction": 0.2908,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "655": {
+   "messages": 7588,
+   "changing_bits": 29,
+   "repeated_payload_fraction": 0.0,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 1.0
+   }
+  },
+  "65C": {
+   "messages": 70518,
+   "changing_bits": 40,
+   "repeated_payload_fraction": 0.66,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.299909,
+    "road/ambient_dyno_exercise_all_bits": 0.011966,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "662": {
+   "messages": 353223,
+   "changing_bits": 11,
+   "repeated_payload_fraction": 0.9768,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "66C": {
+   "messages": 71368,
+   "changing_bits": 7,
+   "repeated_payload_fraction": 0.7383,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "671": {
+   "messages": 777,
+   "changing_bits": 4,
+   "repeated_payload_fraction": 0.0341,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "67D": {
+   "messages": 8774,
+   "changing_bits": 23,
+   "repeated_payload_fraction": 0.8631,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 1.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "684": {
+   "messages": 70614,
+   "changing_bits": 41,
+   "repeated_payload_fraction": 0.6747,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 1.0
+   }
+  },
+  "69D": {
+   "messages": 7125,
+   "changing_bits": 48,
+   "repeated_payload_fraction": 0.9473,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.749574,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.920613
+   }
+  },
+  "69E": {
+   "messages": 348357,
+   "changing_bits": 31,
+   "repeated_payload_fraction": 0.4595,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.002738
+   }
+  },
+  "6D7": {
+   "messages": 7508,
+   "changing_bits": 34,
+   "repeated_payload_fraction": 0.0008,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 1.0
+   }
+  },
+  "6E0": {
+   "messages": 751918,
+   "changing_bits": 56,
+   "repeated_payload_fraction": 0.3341,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  },
+  "6FC": {
+   "messages": 71217,
+   "changing_bits": 34,
+   "repeated_payload_fraction": 0.0776,
+   "held_out_constant_bit_change_fraction": {
+    "road/ambient_dyno_drive_basic_long": 0.0,
+    "road/ambient_dyno_drive_extended_long": 0.0,
+    "road/ambient_dyno_idle_radio_infotainment": 0.0,
+    "road/ambient_dyno_exercise_all_bits": 0.0,
+    "road/ambient_highway_street_driving_long#train": 0.0
+   }
+  }
+ }
+}

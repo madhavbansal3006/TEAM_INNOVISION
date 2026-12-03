@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0-draft",
+  "event_type": "detection",
+  "event_id": "49a0e25f-8928-4edd-8382-0a8cf0a091a1",
+  "run_id": "5fce649b-5751-41f2-9d44-abf61e136ed0",
+  "sequence": 200,
+  "emitted_time": "2026-11-30T11:59:50.972481Z",
+  "model_profile": {
+    "profile_id": "road-single-vehicle-rules-v1",
+    "vehicle_specific": true,
+    "scope_note": "Learned from one vehicle in the ROAD dataset. Not valid for other vehicles without separate training and testing.",
+    "rule_version": "1.0",
+    "freeze_sha256": "e35a135602583d8e3f9dddef638b87f5f006dd73ef47045ec49e89564913f60e",
+    "model_sha256": "754b025e7719cc3db6305cabde102c1e0095ec7d81ceb507ae49f703e2b4db67"
+  },
+  "detection": {
+    "event_id": "88d08ffcc4044768bdd8e5ae8814a0c5-200",
+    "event_time_us": 1000000,
+    "rule_id": "R2",
+    "rule_version": "1.0",
+    "can_id": 208,
+    "severity": "high",
+    "evidence": {
+      "measured": 200,
+      "limit": 112,
+      "window_us": 1000000
+    },
+    "alert_enabled": true
+  },
+  "alert_sent_time": "2026-11-30T11:59:50.972481Z"
+}

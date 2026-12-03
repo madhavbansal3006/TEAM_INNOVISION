@@ -1,0 +1,23 @@
+{
+ "note": "SHA-256 of the 18 files approved at the end of Phase 2. Phase 1 files are listed in phase1_checksums.json.",
+ "files": {
+  "component3_io/__init__.py": "bf32c4f3ca75211e870f38dbb6acbc7bf3e725f245fe31e6093afc77c9cb019e",
+  "component3_io/event_log.py": "9e866df0d1b1b4777c168ea7340494ce210b19f9bca5238a8a3071c6e943d442",
+  "component3_io/formats.py": "4ba40ac8173e6c3ce34756c1f0553e79d73e4f99c62cec919f30ea58c1c4072e",
+  "component3_io/frozen_access.py": "58226ba0b84ffa715290fd3f4f68a8849a4996ee0c6a64a481f42286e85cf7aa",
+  "component3_io/paths.py": "65c51400829bbee36221733138ee8e617e02a5da275f631717f5f25f684e9c51",
+  "component3_io/pipeline.py": "ce1a6abb24cb7215dcbb58d123c5cf9824c52d4f4c6e25ad54204903b95a0b88",
+  "component3_io/replay.py": "775c7d19342f4d35b99faca42e0fc2aca1be862f63682619d19a18842443dd99",
+  "component3_io/runtime_events.py": "eaf1b92fa35ff1435fee0f49451a02fb2c67ec0c6375def63d8e228462fb1c2a",
+  "component3_io/simulator.py": "3e2c04739efbba20cc791ebba3ec90ebdbe5c7d6a5145695efda435a4a24cc27",
+  "component3_io/sources.py": "40d25c723e34fc4bd8a8d1636c2d88336cc6791946d1b4df4c52ae0eb9bff091",
+  "docs/input_output_v1.md": "c9e4f8e835aeaccdea8b284f5d712e3ba5c3e8fa3ee457f7ae62185ee15202e3",
+  "examples/runtime_status_event.json": "dcb39dea2d491c624295e7e2c8317f7bc9f6f1751dfef69ab5c804c6db0d33c7",
+  "phase1_checksums.json": "570ab5366a2b86ebab4b0d0390509494b721a960fb5df3b11f9ea53d135937fd",
+  "schemas/runtime_status_v1.schema.json": "be12e2085a3344b8ac4bf8a1d71deea2194a9676eb6e4d5e930a90ac21a14cfb",
+  "tests_phase2/p2_helpers.py": "cd25e3d65d75597e9971b0c939c4ec3b76859f6e7834a5ec211abcee0192fe6c",
+  "tests_phase2/test_p2_input.py": "8b237a70e1f7a77fb673d744a87a7d965b7dcd154aeb60909a5f778d3ae92179",
+  "tests_phase2/test_p2_output.py": "2be3d593d3bf2be7a002e160663295530d99e39495fa2170a72e4ba0fe35df0f",
+  "verify_phase2.py": "2462ddc24f339e9fd48adac63ba6810b501b565abe47496764f3f060274fa3c4"
+ }
+}

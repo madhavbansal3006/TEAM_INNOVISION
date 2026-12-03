@@ -1,0 +1,304 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:circuit:component3:runtime-status:1.0-draft",
+  "title": "CIRCUIT Component 3 runtime status event (DRAFT)",
+  "description": "Draft Component 3 contract for future integration. It is NOT the final contract for the whole CIRCUIT system. It adds to the Phase 1 event schema and does not change it.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "event_type",
+    "event_id",
+    "run_id",
+    "runtime_sequence",
+    "emitted_time",
+    "model_profile",
+    "runtime"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "runtime-1.0-draft"
+    },
+    "event_type": {
+      "const": "runtime_status"
+    },
+    "event_id": {
+      "$ref": "#/$defs/uuid4"
+    },
+    "run_id": {
+      "$ref": "#/$defs/uuid4"
+    },
+    "runtime_sequence": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "emitted_time": {
+      "$ref": "#/$defs/utc_time"
+    },
+    "model_profile": {
+      "$ref": "#/$defs/model_profile"
+    },
+    "runtime": {
+      "type": "object",
+      "required": [
+        "code",
+        "message",
+        "input_kind",
+        "security_assessment",
+        "silence_ms",
+        "end_reason",
+        "counters"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "enum": [
+            "RUN_STARTED",
+            "RUN_ENDED",
+            "RUN_FAILED",
+            "NO_INPUT",
+            "INPUT_RESUMED",
+            "INPUT_DROPPED",
+            "SOURCE_ERROR",
+            "EVENT_LOG_FULL",
+            "EVENT_LOG_FAILED",
+            "OUTPUT_FAILED"
+          ]
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "input_kind": {
+          "enum": [
+            "simulated",
+            "recording",
+            "development_replay",
+            "stream",
+            "live"
+          ],
+          "description": "The type of input, never its name or location."
+        },
+        "security_assessment": {
+          "const": "not_assessed"
+        },
+        "silence_ms": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "end_reason": {
+          "enum": [
+            null,
+            "input_ended",
+            "stop_requested",
+            "source_error",
+            "detector_failed",
+            "no_working_output"
+          ]
+        },
+        "counters": {
+          "type": "object",
+          "required": [
+            "items_received",
+            "malformed_inputs",
+            "input_dropped",
+            "events_produced",
+            "events_logged",
+            "events_not_logged",
+            "events_delivered",
+            "events_not_delivered"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "items_received": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "malformed_inputs": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "input_dropped": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "events_produced": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "events_logged": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "events_not_logged": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "events_delivered": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "events_not_delivered": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "description": "Totals from before this event."
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "type": "object",
+            "required": [
+              "code"
+            ],
+            "properties": {
+              "code": {
+                "enum": [
+                  "NO_INPUT",
+                  "INPUT_RESUMED"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "silence_ms": {
+                "type": "integer"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "silence_ms": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "required": [
+              "code"
+            ],
+            "properties": {
+              "code": {
+                "const": "RUN_ENDED"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "end_reason": {
+                "enum": [
+                  "input_ended",
+                  "stop_requested"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "required": [
+              "code"
+            ],
+            "properties": {
+              "code": {
+                "const": "RUN_FAILED"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "end_reason": {
+                "enum": [
+                  "source_error",
+                  "detector_failed",
+                  "no_working_output"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "required": [
+              "code"
+            ],
+            "properties": {
+              "code": {
+                "enum": [
+                  "RUN_ENDED",
+                  "RUN_FAILED"
+                ]
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "end_reason": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "$defs": {
+    "uuid4": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+    },
+    "utc_time": {
+      "type": "string",
+      "description": "Computer clock time in UTC. Never used for detection.",
+      "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9][.][0-9]{6}Z$"
+    },
+    "model_profile": {
+      "type": "object",
+      "required": [
+        "profile_id",
+        "vehicle_specific",
+        "scope_note",
+        "rule_version",
+        "freeze_sha256",
+        "model_sha256"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "profile_id": {
+          "const": "road-single-vehicle-rules-v1"
+        },
+        "vehicle_specific": {
+          "const": true
+        },
+        "scope_note": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "rule_version": {
+          "const": "1.0"
+        },
+        "freeze_sha256": {
+          "const": "e35a135602583d8e3f9dddef638b87f5f006dd73ef47045ec49e89564913f60e"
+        },
+        "model_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "description": "Describes the MODEL, never the input recording."
+    }
+  }
+}

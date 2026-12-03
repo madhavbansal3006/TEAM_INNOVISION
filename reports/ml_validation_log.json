@@ -1,0 +1,8 @@
+{
+ "methods_allowed_to_open_validation": [],
+ "training_checks_sha256": "d14af95873030b0a9cdaaceeed787e4cfe2ce32d13568cb4fcfa2d542efaeefc",
+ "models_sha256": {
+  "M1": "00cadf5440b45f8f456c57bb7e6f7e1e25b10e39265aae426f22934d27d103e2",
+  "B0": "f8f9120e2f5ab24303139464267be8d06a72dcf016be8480cf2865ce2f81c82c"
+ }
+}

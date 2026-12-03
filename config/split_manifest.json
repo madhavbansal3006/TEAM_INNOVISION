@@ -1,0 +1,1528 @@
+{
+ "schema_version": 1,
+ "approved_split": "reports/dataset_reconnaissance.md, Section 10",
+ "time_unit": "microseconds since the first row of each file; ranges are [start, end)",
+ "segment_gap_us": 1000000,
+ "entries": [
+  {
+   "id": "road/ambient_dyno_drive_basic_long",
+   "track": "A",
+   "source": "road",
+   "capture_id": "ambient_dyno_drive_basic_long",
+   "format": "road_log",
+   "path": "road/ambient/ambient_dyno_drive_basic_long.log",
+   "purpose": "train",
+   "kind": "normal",
+   "start_us": 0,
+   "end_us": 1250943530,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/ambient_dyno_drive_extended_long",
+   "track": "A",
+   "source": "road",
+   "capture_id": "ambient_dyno_drive_extended_long",
+   "format": "road_log",
+   "path": "road/ambient/ambient_dyno_drive_extended_long.log",
+   "purpose": "train",
+   "kind": "normal",
+   "start_us": 0,
+   "end_us": 657876346,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/ambient_dyno_idle_radio_infotainment",
+   "track": "A",
+   "source": "road",
+   "capture_id": "ambient_dyno_idle_radio_infotainment",
+   "format": "road_log",
+   "path": "road/ambient/ambient_dyno_idle_radio_infotainment.log",
+   "purpose": "train",
+   "kind": "normal",
+   "start_us": 0,
+   "end_us": 660784026,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/ambient_dyno_exercise_all_bits",
+   "track": "A",
+   "source": "road",
+   "capture_id": "ambient_dyno_exercise_all_bits",
+   "format": "road_log",
+   "path": "road/ambient/ambient_dyno_exercise_all_bits.log",
+   "purpose": "train",
+   "kind": "normal",
+   "start_us": 0,
+   "end_us": 2172804313,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/ambient_dyno_drive_basic_short",
+   "track": "A",
+   "source": "road",
+   "capture_id": "ambient_dyno_drive_basic_short",
+   "format": "road_log",
+   "path": "road/ambient/ambient_dyno_drive_basic_short.log",
+   "purpose": "validation",
+   "kind": "normal",
+   "start_us": 0,
+   "end_us": 444750611,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/ambient_dyno_drive_extended_short",
+   "track": "A",
+   "source": "road",
+   "capture_id": "ambient_dyno_drive_extended_short",
+   "format": "road_log",
+   "path": "road/ambient/ambient_dyno_drive_extended_short.log",
+   "purpose": "validation",
+   "kind": "normal",
+   "start_us": 0,
+   "end_us": 359809908,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/ambient_dyno_drive_radio_infotainment",
+   "track": "A",
+   "source": "road",
+   "capture_id": "ambient_dyno_drive_radio_infotainment",
+   "format": "road_log",
+   "path": "road/ambient/ambient_dyno_drive_radio_infotainment.log",
+   "purpose": "validation",
+   "kind": "normal",
+   "start_us": 0,
+   "end_us": 390455631,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/ambient_dyno_drive_benign_anomaly",
+   "track": "A",
+   "source": "road",
+   "capture_id": "ambient_dyno_drive_benign_anomaly",
+   "format": "road_log",
+   "path": "road/ambient/ambient_dyno_drive_benign_anomaly.log",
+   "purpose": "test_normal",
+   "kind": "normal",
+   "start_us": 0,
+   "end_us": 456455965,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/ambient_dyno_drive_winter",
+   "track": "A",
+   "source": "road",
+   "capture_id": "ambient_dyno_drive_winter",
+   "format": "road_log",
+   "path": "road/ambient/ambient_dyno_drive_winter.log",
+   "purpose": "test_normal",
+   "kind": "normal",
+   "start_us": 0,
+   "end_us": 47730523,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/ambient_dyno_reverse",
+   "track": "A",
+   "source": "road",
+   "capture_id": "ambient_dyno_reverse",
+   "format": "road_log",
+   "path": "road/ambient/ambient_dyno_reverse.log",
+   "purpose": "test_normal",
+   "kind": "normal",
+   "start_us": 0,
+   "end_us": 51434145,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/ambient_highway_street_driving_diagnostics",
+   "track": "A",
+   "source": "road",
+   "capture_id": "ambient_highway_street_driving_diagnostics",
+   "format": "road_log",
+   "path": "road/ambient/ambient_highway_street_driving_diagnostics.log",
+   "purpose": "test_normal",
+   "kind": "normal",
+   "start_us": 0,
+   "end_us": 469941704,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/ambient_highway_street_driving_long#validation",
+   "track": "A",
+   "source": "road",
+   "capture_id": "ambient_highway_street_driving_long",
+   "format": "road_log",
+   "path": "road/ambient/ambient_highway_street_driving_long.log",
+   "purpose": "validation",
+   "kind": "normal",
+   "start_us": 0,
+   "end_us": 753000000,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/ambient_highway_street_driving_long#train",
+   "track": "A",
+   "source": "road",
+   "capture_id": "ambient_highway_street_driving_long",
+   "format": "road_log",
+   "path": "road/ambient/ambient_highway_street_driving_long.log",
+   "purpose": "train",
+   "kind": "normal",
+   "start_us": 813000000,
+   "end_us": 3764317592,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/accelerator_attack_drive_1",
+   "track": "A",
+   "source": "road",
+   "capture_id": "accelerator_attack_drive_1",
+   "format": "road_log",
+   "path": "road/attacks/accelerator_attack_drive_1.log",
+   "purpose": "case_study",
+   "kind": "compromised",
+   "start_us": 0,
+   "end_us": 86462911,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/accelerator_attack_drive_2",
+   "track": "A",
+   "source": "road",
+   "capture_id": "accelerator_attack_drive_2",
+   "format": "road_log",
+   "path": "road/attacks/accelerator_attack_drive_2.log",
+   "purpose": "case_study",
+   "kind": "compromised",
+   "start_us": 0,
+   "end_us": 72868276,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/accelerator_attack_reverse_1",
+   "track": "A",
+   "source": "road",
+   "capture_id": "accelerator_attack_reverse_1",
+   "format": "road_log",
+   "path": "road/attacks/accelerator_attack_reverse_1.log",
+   "purpose": "case_study",
+   "kind": "compromised",
+   "start_us": 0,
+   "end_us": 86134491,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/accelerator_attack_reverse_2",
+   "track": "A",
+   "source": "road",
+   "capture_id": "accelerator_attack_reverse_2",
+   "format": "road_log",
+   "path": "road/attacks/accelerator_attack_reverse_2.log",
+   "purpose": "case_study",
+   "kind": "compromised",
+   "start_us": 0,
+   "end_us": 105438373,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/correlated_signal_attack_1",
+   "track": "A",
+   "source": "road",
+   "capture_id": "correlated_signal_attack_1",
+   "format": "road_log",
+   "path": "road/attacks/correlated_signal_attack_1.log",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 33101853,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/correlated_signal_attack_1_masquerade",
+   "track": "A",
+   "source": "road",
+   "capture_id": "correlated_signal_attack_1_masquerade",
+   "format": "road_log",
+   "path": "road/attacks/correlated_signal_attack_1_masquerade.log",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 33101853,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/correlated_signal_attack_2",
+   "track": "A",
+   "source": "road",
+   "capture_id": "correlated_signal_attack_2",
+   "format": "road_log",
+   "path": "road/attacks/correlated_signal_attack_2.log",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 28226894,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/correlated_signal_attack_2_masquerade",
+   "track": "A",
+   "source": "road",
+   "capture_id": "correlated_signal_attack_2_masquerade",
+   "format": "road_log",
+   "path": "road/attacks/correlated_signal_attack_2_masquerade.log",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 28226894,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/correlated_signal_attack_3",
+   "track": "A",
+   "source": "road",
+   "capture_id": "correlated_signal_attack_3",
+   "format": "road_log",
+   "path": "road/attacks/correlated_signal_attack_3.log",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 16963906,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/correlated_signal_attack_3_masquerade",
+   "track": "A",
+   "source": "road",
+   "capture_id": "correlated_signal_attack_3_masquerade",
+   "format": "road_log",
+   "path": "road/attacks/correlated_signal_attack_3_masquerade.log",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 16963906,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/fuzzing_attack_1",
+   "track": "A",
+   "source": "road",
+   "capture_id": "fuzzing_attack_1",
+   "format": "road_log",
+   "path": "road/attacks/fuzzing_attack_1.log",
+   "purpose": "dev_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 20338950,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/fuzzing_attack_2",
+   "track": "A",
+   "source": "road",
+   "capture_id": "fuzzing_attack_2",
+   "format": "road_log",
+   "path": "road/attacks/fuzzing_attack_2.log",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 13365330,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/fuzzing_attack_3",
+   "track": "A",
+   "source": "road",
+   "capture_id": "fuzzing_attack_3",
+   "format": "road_log",
+   "path": "road/attacks/fuzzing_attack_3.log",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 5482838,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/max_engine_coolant_temp_attack",
+   "track": "A",
+   "source": "road",
+   "capture_id": "max_engine_coolant_temp_attack",
+   "format": "road_log",
+   "path": "road/attacks/max_engine_coolant_temp_attack.log",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 25875549,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/max_engine_coolant_temp_attack_masquerade",
+   "track": "A",
+   "source": "road",
+   "capture_id": "max_engine_coolant_temp_attack_masquerade",
+   "format": "road_log",
+   "path": "road/attacks/max_engine_coolant_temp_attack_masquerade.log",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 25875549,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/max_speedometer_attack_1",
+   "track": "A",
+   "source": "road",
+   "capture_id": "max_speedometer_attack_1",
+   "format": "road_log",
+   "path": "road/attacks/max_speedometer_attack_1.log",
+   "purpose": "dev_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 88021578,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/max_speedometer_attack_1_masquerade",
+   "track": "A",
+   "source": "road",
+   "capture_id": "max_speedometer_attack_1_masquerade",
+   "format": "road_log",
+   "path": "road/attacks/max_speedometer_attack_1_masquerade.log",
+   "purpose": "dev_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 88021578,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/max_speedometer_attack_2",
+   "track": "A",
+   "source": "road",
+   "capture_id": "max_speedometer_attack_2",
+   "format": "road_log",
+   "path": "road/attacks/max_speedometer_attack_2.log",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 59696974,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/max_speedometer_attack_2_masquerade",
+   "track": "A",
+   "source": "road",
+   "capture_id": "max_speedometer_attack_2_masquerade",
+   "format": "road_log",
+   "path": "road/attacks/max_speedometer_attack_2_masquerade.log",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 59696974,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/max_speedometer_attack_3",
+   "track": "A",
+   "source": "road",
+   "capture_id": "max_speedometer_attack_3",
+   "format": "road_log",
+   "path": "road/attacks/max_speedometer_attack_3.log",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 86766668,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/max_speedometer_attack_3_masquerade",
+   "track": "A",
+   "source": "road",
+   "capture_id": "max_speedometer_attack_3_masquerade",
+   "format": "road_log",
+   "path": "road/attacks/max_speedometer_attack_3_masquerade.log",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 86766668,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/reverse_light_off_attack_1",
+   "track": "A",
+   "source": "road",
+   "capture_id": "reverse_light_off_attack_1",
+   "format": "road_log",
+   "path": "road/attacks/reverse_light_off_attack_1.log",
+   "purpose": "dev_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 28109870,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/reverse_light_off_attack_1_masquerade",
+   "track": "A",
+   "source": "road",
+   "capture_id": "reverse_light_off_attack_1_masquerade",
+   "format": "road_log",
+   "path": "road/attacks/reverse_light_off_attack_1_masquerade.log",
+   "purpose": "dev_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 28109870,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/reverse_light_off_attack_2",
+   "track": "A",
+   "source": "road",
+   "capture_id": "reverse_light_off_attack_2",
+   "format": "road_log",
+   "path": "road/attacks/reverse_light_off_attack_2.log",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 40665297,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/reverse_light_off_attack_2_masquerade",
+   "track": "A",
+   "source": "road",
+   "capture_id": "reverse_light_off_attack_2_masquerade",
+   "format": "road_log",
+   "path": "road/attacks/reverse_light_off_attack_2_masquerade.log",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 40665297,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/reverse_light_off_attack_3",
+   "track": "A",
+   "source": "road",
+   "capture_id": "reverse_light_off_attack_3",
+   "format": "road_log",
+   "path": "road/attacks/reverse_light_off_attack_3.log",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 57884883,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/reverse_light_off_attack_3_masquerade",
+   "track": "A",
+   "source": "road",
+   "capture_id": "reverse_light_off_attack_3_masquerade",
+   "format": "road_log",
+   "path": "road/attacks/reverse_light_off_attack_3_masquerade.log",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 57884883,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/reverse_light_on_attack_1",
+   "track": "A",
+   "source": "road",
+   "capture_id": "reverse_light_on_attack_1",
+   "format": "road_log",
+   "path": "road/attacks/reverse_light_on_attack_1.log",
+   "purpose": "dev_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 54850208,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/reverse_light_on_attack_1_masquerade",
+   "track": "A",
+   "source": "road",
+   "capture_id": "reverse_light_on_attack_1_masquerade",
+   "format": "road_log",
+   "path": "road/attacks/reverse_light_on_attack_1_masquerade.log",
+   "purpose": "dev_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 54850208,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/reverse_light_on_attack_2",
+   "track": "A",
+   "source": "road",
+   "capture_id": "reverse_light_on_attack_2",
+   "format": "road_log",
+   "path": "road/attacks/reverse_light_on_attack_2.log",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 72020906,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/reverse_light_on_attack_2_masquerade",
+   "track": "A",
+   "source": "road",
+   "capture_id": "reverse_light_on_attack_2_masquerade",
+   "format": "road_log",
+   "path": "road/attacks/reverse_light_on_attack_2_masquerade.log",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 72020906,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/reverse_light_on_attack_3",
+   "track": "A",
+   "source": "road",
+   "capture_id": "reverse_light_on_attack_3",
+   "format": "road_log",
+   "path": "road/attacks/reverse_light_on_attack_3.log",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 64258772,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "road/reverse_light_on_attack_3_masquerade",
+   "track": "A",
+   "source": "road",
+   "capture_id": "reverse_light_on_attack_3_masquerade",
+   "format": "road_log",
+   "path": "road/attacks/reverse_light_on_attack_3_masquerade.log",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 64258772,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "hcrl/normal_run_data#train",
+   "track": "B",
+   "source": "hcrl",
+   "capture_id": "normal_run_data",
+   "format": "hcrl_txt",
+   "path": "9) Car-Hacking Dataset/normal_run_data.txt",
+   "purpose": "train",
+   "kind": "normal",
+   "start_us": 0,
+   "end_us": 354505599,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "hcrl/normal_run_data#validation",
+   "track": "B",
+   "source": "hcrl",
+   "capture_id": "normal_run_data",
+   "format": "hcrl_txt",
+   "path": "9) Car-Hacking Dataset/normal_run_data.txt",
+   "purpose": "validation",
+   "kind": "normal",
+   "start_us": 364505599,
+   "end_us": 506436572,
+   "expected_rejected_rows": 1
+  },
+  {
+   "id": "hcrl/DoS_dataset#dev",
+   "track": "B",
+   "source": "hcrl",
+   "capture_id": "DoS_dataset",
+   "format": "hcrl_csv",
+   "path": "9) Car-Hacking Dataset/DoS_dataset.csv",
+   "purpose": "dev_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 679916054,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "hcrl/DoS_dataset#test",
+   "track": "B",
+   "source": "hcrl",
+   "capture_id": "DoS_dataset",
+   "format": "hcrl_csv",
+   "path": "9) Car-Hacking Dataset/DoS_dataset.csv",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 680923591,
+   "end_us": 2328671777,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "hcrl/DoS_dataset#tail",
+   "track": "B",
+   "source": "hcrl",
+   "capture_id": "DoS_dataset",
+   "format": "hcrl_csv",
+   "path": "9) Car-Hacking Dataset/DoS_dataset.csv",
+   "purpose": "test_normal",
+   "kind": "normal",
+   "start_us": 2351030043,
+   "end_us": 2832669518,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "hcrl/Fuzzy_dataset#dev",
+   "track": "B",
+   "source": "hcrl",
+   "capture_id": "Fuzzy_dataset",
+   "format": "hcrl_csv",
+   "path": "9) Car-Hacking Dataset/Fuzzy_dataset.csv",
+   "purpose": "dev_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 736518307,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "hcrl/Fuzzy_dataset#test",
+   "track": "B",
+   "source": "hcrl",
+   "capture_id": "Fuzzy_dataset",
+   "format": "hcrl_csv",
+   "path": "9) Car-Hacking Dataset/Fuzzy_dataset.csv",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 737522558,
+   "end_us": 2466033286,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "hcrl/gear_dataset#dev",
+   "track": "B",
+   "source": "hcrl",
+   "capture_id": "gear_dataset",
+   "format": "hcrl_csv",
+   "path": "9) Car-Hacking Dataset/gear_dataset.csv",
+   "purpose": "dev_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 580047935,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "hcrl/gear_dataset#test",
+   "track": "B",
+   "source": "hcrl",
+   "capture_id": "gear_dataset",
+   "format": "hcrl_csv",
+   "path": "9) Car-Hacking Dataset/gear_dataset.csv",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 581068528,
+   "end_us": 1949237060,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "hcrl/RPM_dataset#dev",
+   "track": "B",
+   "source": "hcrl",
+   "capture_id": "RPM_dataset",
+   "format": "hcrl_csv",
+   "path": "9) Car-Hacking Dataset/RPM_dataset.csv",
+   "purpose": "dev_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 581373500,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "hcrl/RPM_dataset#test",
+   "track": "B",
+   "source": "hcrl",
+   "capture_id": "RPM_dataset",
+   "format": "hcrl_csv",
+   "path": "9) Car-Hacking Dataset/RPM_dataset.csv",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 582380201,
+   "end_us": 1952439571,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "syncan/train_1",
+   "track": "C",
+   "source": "syncan",
+   "capture_id": "train_1",
+   "format": "syncan_csv",
+   "path": "SynCAN-master/train_1.csv",
+   "purpose": "train",
+   "kind": "normal",
+   "start_us": 0,
+   "end_us": 15526091139,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "syncan/train_2",
+   "track": "C",
+   "source": "syncan",
+   "capture_id": "train_2",
+   "format": "syncan_csv",
+   "path": "SynCAN-master/train_2.csv",
+   "purpose": "train",
+   "kind": "normal",
+   "start_us": 0,
+   "end_us": 15526076454,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "syncan/train_3",
+   "track": "C",
+   "source": "syncan",
+   "capture_id": "train_3",
+   "format": "syncan_csv",
+   "path": "SynCAN-master/train_3.csv",
+   "purpose": "train",
+   "kind": "normal",
+   "start_us": 0,
+   "end_us": 15466096941,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "syncan/train_4",
+   "track": "C",
+   "source": "syncan",
+   "capture_id": "train_4",
+   "format": "syncan_csv",
+   "path": "SynCAN-master/train_4.csv",
+   "purpose": "validation",
+   "kind": "normal",
+   "start_us": 0,
+   "end_us": 15526108940,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "syncan/test_normal",
+   "track": "C",
+   "source": "syncan",
+   "capture_id": "test_normal",
+   "format": "syncan_csv",
+   "path": "SynCAN-master/test_normal.csv",
+   "purpose": "test_normal",
+   "kind": "normal",
+   "start_us": 0,
+   "end_us": 4500473362,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "syncan/test_continuous",
+   "track": "C",
+   "source": "syncan",
+   "capture_id": "test_continuous",
+   "format": "syncan_csv",
+   "path": "SynCAN-master/test_continuous.csv",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 4500463153,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "syncan/test_flooding",
+   "track": "C",
+   "source": "syncan",
+   "capture_id": "test_flooding",
+   "format": "syncan_csv",
+   "path": "SynCAN-master/test_flooding.csv",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 4500470755,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "syncan/test_plateau",
+   "track": "C",
+   "source": "syncan",
+   "capture_id": "test_plateau",
+   "format": "syncan_csv",
+   "path": "SynCAN-master/test_plateau.csv",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 4500474595,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "syncan/test_playback",
+   "track": "C",
+   "source": "syncan",
+   "capture_id": "test_playback",
+   "format": "syncan_csv",
+   "path": "SynCAN-master/test_playback.csv",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 4500465299,
+   "expected_rejected_rows": 0
+  },
+  {
+   "id": "syncan/test_suppress",
+   "track": "C",
+   "source": "syncan",
+   "capture_id": "test_suppress",
+   "format": "syncan_csv",
+   "path": "SynCAN-master/test_suppress.csv",
+   "purpose": "test_attack",
+   "kind": "attack",
+   "start_us": 0,
+   "end_us": 4500463616,
+   "expected_rejected_rows": 0
+  }
+ ],
+ "excluded_ranges": [
+  {
+   "path": "road/ambient/ambient_highway_street_driving_long.log",
+   "start_us": 753000000,
+   "end_us": 813000000,
+   "reason": "60 s guard gap"
+  },
+  {
+   "path": "9) Car-Hacking Dataset/normal_run_data.txt",
+   "start_us": 354505599,
+   "end_us": 364505599,
+   "reason": "10 s guard gap"
+  },
+  {
+   "path": "9) Car-Hacking Dataset/DoS_dataset.csv",
+   "start_us": 679916054,
+   "end_us": 680923591,
+   "reason": "guard gap between bursts 90 and 91"
+  },
+  {
+   "path": "9) Car-Hacking Dataset/DoS_dataset.csv",
+   "start_us": 2328671777,
+   "end_us": 2351030043,
+   "reason": "recording gap (contains no rows)"
+  },
+  {
+   "path": "9) Car-Hacking Dataset/Fuzzy_dataset.csv",
+   "start_us": 736518307,
+   "end_us": 737522558,
+   "reason": "guard gap between bursts 90 and 91"
+  },
+  {
+   "path": "9) Car-Hacking Dataset/Fuzzy_dataset.csv",
+   "start_us": 2466033286,
+   "end_us": 5005515593,
+   "reason": "recording gap (contains no rows)"
+  },
+  {
+   "path": "9) Car-Hacking Dataset/Fuzzy_dataset.csv",
+   "start_us": 5005515593,
+   "end_us": 5487155068,
+   "reason": "duplicate shared tail (DoS copy is used)"
+  },
+  {
+   "path": "9) Car-Hacking Dataset/gear_dataset.csv",
+   "start_us": 580047935,
+   "end_us": 581068528,
+   "reason": "guard gap between bursts 90 and 91"
+  },
+  {
+   "path": "9) Car-Hacking Dataset/gear_dataset.csv",
+   "start_us": 1949237060,
+   "end_us": 7537362904,
+   "reason": "recording gap (contains no rows)"
+  },
+  {
+   "path": "9) Car-Hacking Dataset/gear_dataset.csv",
+   "start_us": 7537362904,
+   "end_us": 8019002379,
+   "reason": "duplicate shared tail (DoS copy is used)"
+  },
+  {
+   "path": "9) Car-Hacking Dataset/RPM_dataset.csv",
+   "start_us": 581373500,
+   "end_us": 582380201,
+   "reason": "guard gap between bursts 90 and 91"
+  },
+  {
+   "path": "9) Car-Hacking Dataset/RPM_dataset.csv",
+   "start_us": 1952439571,
+   "end_us": 9697374356,
+   "reason": "recording gap (contains no rows)"
+  },
+  {
+   "path": "9) Car-Hacking Dataset/RPM_dataset.csv",
+   "start_us": 9697374356,
+   "end_us": 10179013831,
+   "reason": "duplicate shared tail (DoS copy is used)"
+  },
+  {
+   "path": "SynCAN-master/train_3.csv",
+   "start_us": 15466096941,
+   "end_us": 15526096941,
+   "reason": "60 s guard gap before train_4"
+  }
+ ],
+ "excluded_files": [
+  {
+   "path": "9) Car-Hacking Dataset/normal_run_data/normal_run_data.txt",
+   "reason": "byte-identical duplicate of the normal log"
+  },
+  {
+   "path": "road/signal_extractions/ambient/accelerator_attack_drive_1.csv",
+   "reason": "attack file misplaced in an ambient folder; never use as normal"
+  },
+  {
+   "path": "road/signal_extractions/ambient/accelerator_attack_drive_2.csv",
+   "reason": "attack file misplaced in an ambient folder; never use as normal"
+  },
+  {
+   "path": "road/signal_extractions/ambient/accelerator_attack_reverse_1.csv",
+   "reason": "attack file misplaced in an ambient folder; never use as normal"
+  },
+  {
+   "path": "road/signal_extractions/ambient/accelerator_attack_reverse_2.csv",
+   "reason": "attack file misplaced in an ambient folder; never use as normal"
+  },
+  {
+   "path": "road/signal_extractions/ambient/ambient_dyno_drive_basic_long.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/ambient/ambient_dyno_drive_basic_short.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/ambient/ambient_dyno_drive_benign_anomaly.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/ambient/ambient_dyno_drive_extended_long.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/ambient/ambient_dyno_drive_extended_short.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/ambient/ambient_dyno_drive_radio_infotainment.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/ambient/ambient_dyno_drive_winter.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/ambient/ambient_dyno_exercise_all_bits.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/ambient/ambient_dyno_idle_radio_infotainment.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/ambient/ambient_dyno_reverse.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/ambient/ambient_highway_street_driving_diagnostics.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/ambient/ambient_highway_street_driving_long.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/ambient/correlated_signal_attack_1_masquerade.csv",
+   "reason": "attack file misplaced in an ambient folder; never use as normal"
+  },
+  {
+   "path": "road/signal_extractions/ambient/correlated_signal_attack_2_masquerade.csv",
+   "reason": "attack file misplaced in an ambient folder; never use as normal"
+  },
+  {
+   "path": "road/signal_extractions/ambient/correlated_signal_attack_3_masquerade.csv",
+   "reason": "attack file misplaced in an ambient folder; never use as normal"
+  },
+  {
+   "path": "road/signal_extractions/ambient/max_engine_coolant_temp_attack_masquerade.csv",
+   "reason": "attack file misplaced in an ambient folder; never use as normal"
+  },
+  {
+   "path": "road/signal_extractions/ambient/max_speedometer_attack_1_masquerade.csv",
+   "reason": "attack file misplaced in an ambient folder; never use as normal"
+  },
+  {
+   "path": "road/signal_extractions/ambient/max_speedometer_attack_2_masquerade.csv",
+   "reason": "attack file misplaced in an ambient folder; never use as normal"
+  },
+  {
+   "path": "road/signal_extractions/ambient/max_speedometer_attack_3_masquerade.csv",
+   "reason": "attack file misplaced in an ambient folder; never use as normal"
+  },
+  {
+   "path": "road/signal_extractions/ambient/reverse_light_off_attack_1_masquerade.csv",
+   "reason": "attack file misplaced in an ambient folder; never use as normal"
+  },
+  {
+   "path": "road/signal_extractions/ambient/reverse_light_off_attack_2_masquerade.csv",
+   "reason": "attack file misplaced in an ambient folder; never use as normal"
+  },
+  {
+   "path": "road/signal_extractions/ambient/reverse_light_off_attack_3_masquerade.csv",
+   "reason": "attack file misplaced in an ambient folder; never use as normal"
+  },
+  {
+   "path": "road/signal_extractions/ambient/reverse_light_on_attack_1_masquerade.csv",
+   "reason": "attack file misplaced in an ambient folder; never use as normal"
+  },
+  {
+   "path": "road/signal_extractions/ambient/reverse_light_on_attack_2_masquerade.csv",
+   "reason": "attack file misplaced in an ambient folder; never use as normal"
+  },
+  {
+   "path": "road/signal_extractions/ambient/reverse_light_on_attack_3_masquerade.csv",
+   "reason": "attack file misplaced in an ambient folder; never use as normal"
+  },
+  {
+   "path": "road/signal_extractions/attacks/accelerator_attack_drive_1.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/attacks/accelerator_attack_drive_2.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/attacks/accelerator_attack_reverse_1.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/attacks/accelerator_attack_reverse_2.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/attacks/correlated_signal_attack_1_masquerade.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/attacks/correlated_signal_attack_2_masquerade.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/attacks/correlated_signal_attack_3_masquerade.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/attacks/max_engine_coolant_temp_attack_masquerade.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/attacks/max_speedometer_attack_1_masquerade.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/attacks/max_speedometer_attack_2_masquerade.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/attacks/max_speedometer_attack_3_masquerade.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/attacks/reverse_light_off_attack_1_masquerade.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/attacks/reverse_light_off_attack_2_masquerade.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/attacks/reverse_light_off_attack_3_masquerade.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/attacks/reverse_light_on_attack_1_masquerade.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/attacks/reverse_light_on_attack_2_masquerade.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  },
+  {
+   "path": "road/signal_extractions/attacks/reverse_light_on_attack_3_masquerade.csv",
+   "reason": "decoded copy of a ROAD raw capture; not part of the approved raw track"
+  }
+ ],
+ "shared_tail_start_us": {
+  "9) Car-Hacking Dataset/DoS_dataset.csv": 2351030043,
+  "9) Car-Hacking Dataset/Fuzzy_dataset.csv": 5005515593,
+  "9) Car-Hacking Dataset/gear_dataset.csv": 7537362904,
+  "9) Car-Hacking Dataset/RPM_dataset.csv": 9697374356
+ },
+ "files": {
+  "9) Car-Hacking Dataset/DoS_dataset.csv": {
+   "sha256": "09bf3136647b1d846d13c374f26208f06ffeba18369093fc57c8076fc56b795e",
+   "bytes": 190058708,
+   "rows": 3665771,
+   "span_us": 2832669517
+  },
+  "9) Car-Hacking Dataset/Fuzzy_dataset.csv": {
+   "sha256": "a0e78dff6365a1ad3d314973f1ac5879b57f9b80c40eb07b1e3bbe4aeddaecfe",
+   "bytes": 198520767,
+   "rows": 3838860,
+   "span_us": 5487155067
+  },
+  "9) Car-Hacking Dataset/RPM_dataset.csv": {
+   "sha256": "6718c6cb0a5fe6bdf0e966a680f1d6d7d79c063d603254d6118c16aaeb74974d",
+   "bytes": 239581936,
+   "rows": 4621702,
+   "span_us": 10179013830
+  },
+  "9) Car-Hacking Dataset/gear_dataset.csv": {
+   "sha256": "b4eba43605fff337117ff30e13c33f63b56eec3b00927c8bccb31192df3bee23",
+   "bytes": 230320414,
+   "rows": 4443142,
+   "span_us": 8019002378
+  },
+  "9) Car-Hacking Dataset/normal_run_data.txt": {
+   "sha256": "efbbafbf8e965c0d2f75eb97f1d118d0ae1c4b9f3077a6c4c000a26eb5be97ea",
+   "bytes": 87371776,
+   "rows": 988871,
+   "span_us": 506436571
+  },
+  "SynCAN-master/test_continuous.csv": {
+   "sha256": "609a7e1c29e15259a9bce4ba330462ea2a57dd3c89444892113aa5f2a0be6957",
+   "bytes": 103312862,
+   "rows": 2150052,
+   "span_us": 4500463152
+  },
+  "SynCAN-master/test_flooding.csv": {
+   "sha256": "e34f4d88e3b33810884b91b0e3d1a20db562c3918c4cf14522050193a7d90ec9",
+   "bytes": 123169061,
+   "rows": 2575803,
+   "span_us": 4500470754
+  },
+  "SynCAN-master/test_normal.csv": {
+   "sha256": "cfc8c2278a0ae7f1faabad8f9dcabc06bc25ab8df8b783f056f65af68e96206a",
+   "bytes": 103323024,
+   "rows": 2150052,
+   "span_us": 4500473361
+  },
+  "SynCAN-master/test_plateau.csv": {
+   "sha256": "192f8c8c8db61b03205344845963a0ff8b4b0f94afec69ae37a8d45621bea094",
+   "bytes": 103592320,
+   "rows": 2150052,
+   "span_us": 4500474594
+  },
+  "SynCAN-master/test_playback.csv": {
+   "sha256": "8a1abb348706f1b0f1899e95fc23778437b02f1e748b4ba0b1a068fbfbebf672",
+   "bytes": 103257299,
+   "rows": 2150052,
+   "span_us": 4500465298
+  },
+  "SynCAN-master/test_suppress.csv": {
+   "sha256": "d8152d99504cb3f9171824b1d5036b249b0a7237cd64e077244da15b8cd23c70",
+   "bytes": 101009039,
+   "rows": 2112647,
+   "span_us": 4500463615
+  },
+  "SynCAN-master/train_1.csv": {
+   "sha256": "2bcac8b7165e2daf51018dfc092327f6506e37bf31b49fe61d1070dfcd263f9f",
+   "bytes": 356758055,
+   "rows": 7417430,
+   "span_us": 15526091138
+  },
+  "SynCAN-master/train_2.csv": {
+   "sha256": "11cd4fa06eef8140b186e3b903e2d057368415e5627643d7fe68fd94c36fe26d",
+   "bytes": 356256376,
+   "rows": 7417431,
+   "span_us": 15526076453
+  },
+  "SynCAN-master/train_3.csv": {
+   "sha256": "c7f3efc5534b85814f4ff52b0233f41d541880ef405b4e484d2d87c723971db0",
+   "bytes": 356487129,
+   "rows": 7417431,
+   "span_us": 15526096940
+  },
+  "SynCAN-master/train_4.csv": {
+   "sha256": "5a4afbc1a726ac87fd07f9de2eec942538ca9b2d14500320b3d9a15f59be3a06",
+   "bytes": 356613749,
+   "rows": 7417434,
+   "span_us": 15526108939
+  },
+  "road/ambient/ambient_dyno_drive_basic_long.log": {
+   "sha256": "38b6cf1b806dbff515ce31f287d445ae6148db513d58c79509b2311d62bcffe7",
+   "bytes": 137598512,
+   "rows": 2991272,
+   "span_us": 1250943529
+  },
+  "road/ambient/ambient_dyno_drive_basic_short.log": {
+   "sha256": "c9f65e0050dfbbce10105a48d7da6aae9facb1d3d499b8968262c29cff9612bb",
+   "bytes": 48926704,
+   "rows": 1063624,
+   "span_us": 444750610
+  },
+  "road/ambient/ambient_dyno_drive_benign_anomaly.log": {
+   "sha256": "2578f97340613b93b62a222769332019e78e4014278840c5e569f6b395b4d10d",
+   "bytes": 35489874,
+   "rows": 771519,
+   "span_us": 456455964
+  },
+  "road/ambient/ambient_dyno_drive_extended_long.log": {
+   "sha256": "f06d22c9f67ce5bf42945441b9b0f48b677a4fc3004cb67147cffb1a58c72788",
+   "bytes": 65513568,
+   "rows": 1424208,
+   "span_us": 657876345
+  },
+  "road/ambient/ambient_dyno_drive_extended_short.log": {
+   "sha256": "ddc11a7ed5dcb85b7de063c609638b123eaf59b52939da55ea8a0cbfe6fe24b0",
+   "bytes": 36360332,
+   "rows": 790442,
+   "span_us": 359809907
+  },
+  "road/ambient/ambient_dyno_drive_radio_infotainment.log": {
+   "sha256": "8e06679eaa54d627a9346ab400a6fc51bba9313ed3f50883aeb4ca9ad0365ff4",
+   "bytes": 42911192,
+   "rows": 932852,
+   "span_us": 390455630
+  },
+  "road/ambient/ambient_dyno_drive_winter.log": {
+   "sha256": "29868df8bdab5380ed7b643ebc4bcfdd6c11cca3486830b7b326ff4745433894",
+   "bytes": 5250808,
+   "rows": 114148,
+   "span_us": 47730522
+  },
+  "road/ambient/ambient_dyno_exercise_all_bits.log": {
+   "sha256": "710d0deff388686b05765573b36bccdbbc175fa693caafd6f18fadec0f226cd7",
+   "bytes": 203293412,
+   "rows": 4419422,
+   "span_us": 2172804312
+  },
+  "road/ambient/ambient_dyno_idle_radio_infotainment.log": {
+   "sha256": "a410eb564cab15a3de84f97f4b8d84753c7fcaaed24da7eb05074ac7ef4d800c",
+   "bytes": 72326628,
+   "rows": 1572318,
+   "span_us": 660784025
+  },
+  "road/ambient/ambient_dyno_reverse.log": {
+   "sha256": "c21004cd476155bde8459d7a96b87a8eec996d7410d294f51ee66c3217a13001",
+   "bytes": 5660162,
+   "rows": 123047,
+   "span_us": 51434144
+  },
+  "road/ambient/ambient_highway_street_driving_diagnostics.log": {
+   "sha256": "95ccdc033aadf9156dc055f09ede2ca849b7c69a889c61c74107016c4956fa54",
+   "bytes": 51738546,
+   "rows": 1124751,
+   "span_us": 469941703
+  },
+  "road/ambient/ambient_highway_street_driving_long.log": {
+   "sha256": "5d4d2715dfac8089fdea4e3bfd39609f1e863336657379a705c9ce790efcfc76",
+   "bytes": 405808136,
+   "rows": 8821916,
+   "span_us": 3764317591
+  },
+  "road/attacks/accelerator_attack_drive_1.log": {
+   "sha256": "f25657c7b5b792299d5ff0718fd74192b43ce970daa1e6b12dba0286c27a63c4",
+   "bytes": 9418960,
+   "rows": 204760,
+   "span_us": 86462910
+  },
+  "road/attacks/accelerator_attack_drive_2.log": {
+   "sha256": "b17381d3915b7fe2518866f7b7d293abe280d503ba2fa46e8517e8a365385985",
+   "bytes": 7909056,
+   "rows": 171936,
+   "span_us": 72868275
+  },
+  "road/attacks/accelerator_attack_reverse_1.log": {
+   "sha256": "ad7fdd209587bfb5530d43ac12b9b7fcaa67322244755811aa9bb2be9387afe7",
+   "bytes": 9312562,
+   "rows": 202447,
+   "span_us": 86134490
+  },
+  "road/attacks/accelerator_attack_reverse_2.log": {
+   "sha256": "584a5c102e3cb23a306978f76aef91ea3a7bd5fd5c8ba3493d211c43914b287b",
+   "bytes": 11472998,
+   "rows": 249413,
+   "span_us": 105438372
+  },
+  "road/attacks/correlated_signal_attack_1.log": {
+   "sha256": "46f1c4ecd3392515f8e9b4d6ef8d7ebc5890f6695258dc45ece896ad99cd06f1",
+   "bytes": 3738052,
+   "rows": 81262,
+   "span_us": 33101852
+  },
+  "road/attacks/correlated_signal_attack_1_masquerade.log": {
+   "sha256": "6b6a32c590f766fe338d29840679b5e6aac44c9b193430cdceda06d80e2d4c7e",
+   "bytes": 3642096,
+   "rows": 79176,
+   "span_us": 33101852
+  },
+  "road/attacks/correlated_signal_attack_2.log": {
+   "sha256": "d0f659b172554110e9b67f9951ac478d67ce37481efd6a2dd9ef53b8e305e421",
+   "bytes": 3204222,
+   "rows": 69657,
+   "span_us": 28226893
+  },
+  "road/attacks/correlated_signal_attack_2_masquerade.log": {
+   "sha256": "53cb0ba23ee6a36ae63b731d924a10402a5b28974f746af4aaa801322f3f70eb",
+   "bytes": 3105782,
+   "rows": 67517,
+   "span_us": 28226893
+  },
+  "road/attacks/correlated_signal_attack_3.log": {
+   "sha256": "ef8c97a6a4bd6eaaf14dfc6ff5908c38c02676d3a384e9bcf5b857fe71866110",
+   "bytes": 1924134,
+   "rows": 41829,
+   "span_us": 16963905
+  },
+  "road/attacks/correlated_signal_attack_3_masquerade.log": {
+   "sha256": "e7053700495a18a67882c7666a0344bb0d43e0743744d42e3f502c7a0962e490",
+   "bytes": 1865990,
+   "rows": 40565,
+   "span_us": 16963905
+  },
+  "road/attacks/fuzzing_attack_1.log": {
+   "sha256": "04173a8403e8fc9996d3228889685b93f8327240fcbb84965e64ed853b3d39bc",
+   "bytes": 2269732,
+   "rows": 49342,
+   "span_us": 20338949
+  },
+  "road/attacks/fuzzing_attack_2.log": {
+   "sha256": "99f9ca4c9ebb0fbdebb1bedd3c0ff51869c9efeb8aba6dd8e8006083b7bd9e4f",
+   "bytes": 1488146,
+   "rows": 32351,
+   "span_us": 13365329
+  },
+  "road/attacks/fuzzing_attack_3.log": {
+   "sha256": "53a67622b04e0ff0c63ca10b567a8ee31f17effbb96af8d369b8bbaadc0040aa",
+   "bytes": 608948,
+   "rows": 13238,
+   "span_us": 5482837
+  },
+  "road/attacks/max_engine_coolant_temp_attack.log": {
+   "sha256": "0f907546586b3f9401772df4d7642e995f30e764baa86f0aec46b72598e2b541",
+   "bytes": 2848458,
+   "rows": 61923,
+   "span_us": 25875548
+  },
+  "road/attacks/max_engine_coolant_temp_attack_masquerade.log": {
+   "sha256": "6a6f3e419963b2118a9cc116021e62ad22c4138497aec0840b30f47320595c73",
+   "bytes": 2846526,
+   "rows": 61881,
+   "span_us": 25875548
+  },
+  "road/attacks/max_speedometer_attack_1.log": {
+   "sha256": "6d36e0985dc7e962f600f328d2056d013f759df8a4daeb2db1505274fcecaca1",
+   "bytes": 9816262,
+   "rows": 213397,
+   "span_us": 88021577
+  },
+  "road/attacks/max_speedometer_attack_1_masquerade.log": {
+   "sha256": "9905b3b4305c86f1562659e48327aa9ba471941078dcbf93aea4f001620e20a6",
+   "bytes": 9703838,
+   "rows": 210953,
+   "span_us": 88021577
+  },
+  "road/attacks/max_speedometer_attack_2.log": {
+   "sha256": "20e8877307407de41b66c84d29205e99329590cbf47c1894ffe4713bd29d68dd",
+   "bytes": 6711124,
+   "rows": 145894,
+   "span_us": 59696973
+  },
+  "road/attacks/max_speedometer_attack_2_masquerade.log": {
+   "sha256": "e0fdb8078d2aa9ce26cae34d2dbe216aab654cb77eddfb4917b41f0f574298e3",
+   "bytes": 6566684,
+   "rows": 142754,
+   "span_us": 59696973
+  },
+  "road/attacks/max_speedometer_attack_3.log": {
+   "sha256": "dff0445e7941722227668865e10947e6c7a7bb15d1bf39b9425de4347288bd10",
+   "bytes": 9823346,
+   "rows": 213551,
+   "span_us": 86766667
+  },
+  "road/attacks/max_speedometer_attack_3_masquerade.log": {
+   "sha256": "f8bea0945d47fcbcdea26dcab38845274a20ba17698eb417e68bb3ba57863388",
+   "bytes": 9542424,
+   "rows": 207444,
+   "span_us": 86766667
+  },
+  "road/attacks/reverse_light_off_attack_1.log": {
+   "sha256": "0e253c574f6c8ba2a03c39f7fbbdb2c450bf2c4c072ac817f22c961d32996560",
+   "bytes": 3123492,
+   "rows": 67902,
+   "span_us": 28109869
+  },
+  "road/attacks/reverse_light_off_attack_1_masquerade.log": {
+   "sha256": "4cd8616e2bfd0623b99a72e63876dc966d0c3a29252a2ac4cba736d0bfb0398b",
+   "bytes": 3092580,
+   "rows": 67230,
+   "span_us": 28109869
+  },
+  "road/attacks/reverse_light_off_attack_2.log": {
+   "sha256": "e2247262c4ff7b2d3f9b509916c8c18487a4e5dc8ee0c282ba5c7da0d321ba48",
+   "bytes": 4582888,
+   "rows": 99628,
+   "span_us": 40665296
+  },
+  "road/attacks/reverse_light_off_attack_2_masquerade.log": {
+   "sha256": "e576b6a7a608afebcd6438d92ea0e9f8314936d676a4e46e7700e4cbefd17771",
+   "bytes": 4473822,
+   "rows": 97257,
+   "span_us": 40665296
+  },
+  "road/attacks/reverse_light_off_attack_3.log": {
+   "sha256": "b359e592f92775a9f10540b83f29a2e3de89e77b6828dee698fec3f9a8ee29ad",
+   "bytes": 6479330,
+   "rows": 140855,
+   "span_us": 57884882
+  },
+  "road/attacks/reverse_light_off_attack_3_masquerade.log": {
+   "sha256": "19d02cc4c85c22aaab8e80ee700e0b139cc888c3232b2bd7c371c0877d6a9582",
+   "bytes": 6367366,
+   "rows": 138421,
+   "span_us": 57884882
+  },
+  "road/attacks/reverse_light_on_attack_1.log": {
+   "sha256": "c5c34833e27241ced63b0b6e074d80651897a505f8f4fd6d005f859432384c82",
+   "bytes": 6128902,
+   "rows": 133237,
+   "span_us": 54850207
+  },
+  "road/attacks/reverse_light_on_attack_1_masquerade.log": {
+   "sha256": "9a1d6907104e4a94495552818b8d8aaf0852c8ffc58c12b2f602ee5ee1bffd1e",
+   "bytes": 6037316,
+   "rows": 131246,
+   "span_us": 54850207
+  },
+  "road/attacks/reverse_light_on_attack_2.log": {
+   "sha256": "1f8bb86b754127e61149cecee33ce924a66f1d7e3f7b06890715c240c6843fd3",
+   "bytes": 8093470,
+   "rows": 175945,
+   "span_us": 72020905
+  },
+  "road/attacks/reverse_light_on_attack_2_masquerade.log": {
+   "sha256": "c15e11e83895deeaecf904ca0757efb0acd84053f58637d6d7029c6f58344da1",
+   "bytes": 7923776,
+   "rows": 172256,
+   "span_us": 72020905
+  },
+  "road/attacks/reverse_light_on_attack_3.log": {
+   "sha256": "8ad277b7b19e66a4744f8309c02e4c7a9c149ce4c3b141f557780baefe9dcb8e",
+   "bytes": 7178392,
+   "rows": 156052,
+   "span_us": 64258771
+  },
+  "road/attacks/reverse_light_on_attack_3_masquerade.log": {
+   "sha256": "4fbbce65cbe81c5fd762dd0440486a5dc0bb53cff3f29b408ab798236ba9c6e1",
+   "bytes": 7070246,
+   "rows": 153701,
+   "span_us": 64258771
+  }
+ },
+ "support_files": {
+  "road/attacks/capture_metadata.json": {
+   "sha256": "5340b274dc54894950140d14b0d42ad475800454405e87198117246fe6220fe8"
+  }
+ }
+}

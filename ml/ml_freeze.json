@@ -1,0 +1,33 @@
+{
+ "python": "3.9.6",
+ "numpy": "2.0.2",
+ "platform": "macOS-26.6-arm64-arm-64bit",
+ "files": {
+  "config/rule_baseline_freeze.json": "e35a135602583d8e3f9dddef638b87f5f006dd73ef47045ec49e89564913f60e",
+  "config/split_manifest.json": "be5c64db3fef9f3286380b8fd82671a6d4d2884ab70e4389112f943a5cb0bd51",
+  "config/split_manifest.sha256": "b9fb34ffb93ac47da81832a89a514e5c7105503cc1efe993b508da1e1790c1cd",
+  "ml/circuit_ml/__init__.py": "f9f8348b17a29ee1f4cd36e386661f4956535025dd43a71780cd3defb3ad3a0c",
+  "ml/circuit_ml/crossval.py": "75ea4326892b675cfa3e60384cae6665c70486d15f3657bc603ce6387e695ec3",
+  "ml/circuit_ml/decide.py": "a27b5997bd2e0dd6030de6e77be8ab5a045c1f6344c2221342e1251ed7998f3f",
+  "ml/circuit_ml/detector.py": "36666d8ba4580cc5c93219ffc167cc244ae0513f2f4bee88a65fdd10d02a7695",
+  "ml/circuit_ml/features.py": "cffb1d6c936efb7f5e7f8fc35511d74659f8f6ed48d63f4d9146bea4972fde8f",
+  "ml/circuit_ml/models.py": "7a3e414cd698d967c2462f725e8c022e38de13e3cb6d0cfc30fad35bec65b489",
+  "ml/circuit_ml/recordings.py": "a63b897f1315b88a7467e3f1cbb6f0c2e3d7546ec4f26bf98841592043fdfc8f",
+  "ml/circuit_ml/synthetic.py": "5ac3ac2b6881b4873bf3aae24d30b61d83fda7b11dec2138ee0b2f547a8fdb45",
+  "ml/freeze_ml.py": "6d1b6eecf11a9efe758f0088a2842fdad309585c7dfa7c5b7a9e408e69b5cf92",
+  "ml/models/B0_road.json": "f8f9120e2f5ab24303139464267be8d06a72dcf016be8480cf2865ce2f81c82c",
+  "ml/models/M1_road.json": "00cadf5440b45f8f456c57bb7e6f7e1e25b10e39265aae426f22934d27d103e2",
+  "ml/profile_payload.py": "3d6dd4cd8842fbc26d1480c368c041e6c96aed91319dffa4f8ffa409793e9eb1",
+  "ml/requirements.txt": "4d7aac7d7fadbdca8a970f5269e2991f7788757d72d4e35ce0c8afc88754b516",
+  "ml/run_ml.py": "3f3e1a4e84a3dd2cd8f3ede3a4bf5eddd12811053840f72a7f99354cb48dd14e",
+  "ml/run_tests.py": "74eb766c517f231ccf79f7162c1571ee192ad11a8c24676e202e19c563c59029",
+  "ml/tests/test_ml.py": "22bd5ef301564d440d676f0d0dd9cdfec8e7f33e8cb143ed51771d1d9c0995a2",
+  "reports/ml_development.json": "bb3e8a3a983ee8cb0ae6ab333846490352337076976ca8bdc17307cbb57441e3",
+  "reports/ml_plan.md": "2d5fca1757479bd596835497069cad632c0fc89cbeb344827a31251b1a1a72c8",
+  "reports/ml_synthetic_changes.json": "72ef0021198a824f48e36a8bded0f0680071e66268778fa778cf34c52362a892",
+  "reports/ml_training_checks.json": "d14af95873030b0a9cdaaceeed787e4cfe2ce32d13568cb4fcfa2d542efaeefc",
+  "reports/ml_training_profile.json": "7764e6c3d3ae9c7501ec612b9dca036ce1323177afbaeba0b8c3d0d344ef4622",
+  "reports/ml_validation_decision.json": "d0ca22eb8e12502ba296db6c3e1d0d5d6833aa7e0f818d310cc9287cce853811",
+  "reports/ml_validation_log.json": "624361d14dd439a038acbcb8a4f4a0539185b24ad6f8ca005de5f7c262bb869b"
+ }
+}

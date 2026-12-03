@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0-draft",
+  "event_type": "input_fault",
+  "event_id": "5570496f-b012-4f42-92fe-91ba070f544b",
+  "run_id": "5fce649b-5751-41f2-9d44-abf61e136ed0",
+  "sequence": 409,
+  "emitted_time": "2026-11-30T11:59:50.975293Z",
+  "model_profile": {
+    "profile_id": "road-single-vehicle-rules-v1",
+    "vehicle_specific": true,
+    "scope_note": "Learned from one vehicle in the ROAD dataset. Not valid for other vehicles without separate training and testing.",
+    "rule_version": "1.0",
+    "freeze_sha256": "e35a135602583d8e3f9dddef638b87f5f006dd73ef47045ec49e89564913f60e",
+    "model_sha256": "754b025e7719cc3db6305cabde102c1e0095ec7d81ceb507ae49f703e2b4db67"
+  },
+  "fault": {
+    "code": "UNSUPPORTED_EXTENDED_FRAME",
+    "message": "Extended 29-bit CAN frames are not supported.",
+    "field": "frame_type",
+    "observed": "str with 8 characters: 'extended'",
+    "message_number": 401,
+    "message_time_us": 2000000,
+    "last_accepted_time_us": 1995000,
+    "passed_to_detector": false,
+    "security_assessment": "not_assessed"
+  }
+}

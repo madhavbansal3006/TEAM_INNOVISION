@@ -1,0 +1,1025 @@
+{
+ "passed": true,
+ "checks": [
+  {
+   "check": "files whose SHA-256 differs from the manifest",
+   "passed": true,
+   "actual": [],
+   "expected": []
+  },
+  {
+   "check": "frame/label pairs that do not line up",
+   "passed": true,
+   "actual": 0,
+   "expected": 0
+  },
+  {
+   "check": "frames whose DLC differs from the payload length",
+   "passed": true,
+   "actual": 0,
+   "expected": 0
+  },
+  {
+   "check": "files with unaccounted rows",
+   "passed": true,
+   "actual": [],
+   "expected": []
+  },
+  {
+   "check": "total rejected rows (the one truncated line)",
+   "passed": true,
+   "actual": 1,
+   "expected": 1
+  },
+  {
+   "check": "ROAD FFF rows dropped, outside the guard gap",
+   "passed": true,
+   "actual": [],
+   "expected": []
+  },
+  {
+   "check": "whole ROAD captures with an unexpected segment count",
+   "passed": true,
+   "actual": [],
+   "expected": []
+  },
+  {
+   "check": "normal entries with any label other than NOT_INJECTED",
+   "passed": true,
+   "actual": [],
+   "expected": []
+  },
+  {
+   "check": "accelerator captures with any label other than UNLABELLED",
+   "passed": true,
+   "actual": [],
+   "expected": []
+  },
+  {
+   "check": "masquerade logs",
+   "passed": true,
+   "actual": 13,
+   "expected": 13
+  },
+  {
+   "check": "masquerade/original injected counts that differ",
+   "passed": true,
+   "actual": [],
+   "expected": []
+  },
+  {
+   "check": "masquerade injected counts that differ from the first scan",
+   "passed": true,
+   "actual": [],
+   "expected": []
+  },
+  {
+   "check": "total injected frames in masquerade logs",
+   "passed": true,
+   "actual": 30744,
+   "expected": 30744
+  },
+  {
+   "check": "fuzzing run 1: [injected, ambiguous]",
+   "passed": true,
+   "actual": [
+    592,
+    0
+   ],
+   "expected": [
+    592,
+    0
+   ]
+  },
+  {
+   "check": "fuzzing run 2: [injected, ambiguous]",
+   "passed": true,
+   "actual": [
+    352,
+    1
+   ],
+   "expected": [
+    352,
+    1
+   ]
+  },
+  {
+   "check": "fuzzing run 3: [injected, ambiguous]",
+   "passed": true,
+   "actual": [
+    115,
+    1
+   ],
+   "expected": [
+    115,
+    1
+   ]
+  },
+  {
+   "check": "total ambiguous frames",
+   "passed": true,
+   "actual": 2,
+   "expected": 2
+  },
+  {
+   "check": "decoded CSVs whose rows or IDs do not match the raw log",
+   "passed": true,
+   "actual": [],
+   "expected": []
+  },
+  {
+   "check": "total injected rows in decoded CSVs",
+   "passed": true,
+   "actual": 30728,
+   "expected": 30728
+  },
+  {
+   "check": "decoded/raw label differences",
+   "passed": true,
+   "actual": 16,
+   "expected": 16
+  },
+  {
+   "check": "differences that are NOT a first/last injected frame missing from the CSV",
+   "passed": true,
+   "actual": 0,
+   "expected": 0
+  },
+  {
+   "check": "DoS_dataset: T rows in dev + test",
+   "passed": true,
+   "actual": 587521,
+   "expected": 587521
+  },
+  {
+   "check": "DoS_dataset: bursts in [dev, test]",
+   "passed": true,
+   "actual": [
+    90,
+    210
+   ],
+   "expected": [
+    90,
+    210
+   ]
+  },
+  {
+   "check": "Fuzzy_dataset: T rows in dev + test",
+   "passed": true,
+   "actual": 491847,
+   "expected": 491847
+  },
+  {
+   "check": "Fuzzy_dataset: bursts in [dev, test]",
+   "passed": true,
+   "actual": [
+    90,
+    210
+   ],
+   "expected": [
+    90,
+    210
+   ]
+  },
+  {
+   "check": "gear_dataset: T rows in dev + test",
+   "passed": true,
+   "actual": 597252,
+   "expected": 597252
+  },
+  {
+   "check": "gear_dataset: bursts in [dev, test]",
+   "passed": true,
+   "actual": [
+    90,
+    210
+   ],
+   "expected": [
+    90,
+    210
+   ]
+  },
+  {
+   "check": "RPM_dataset: T rows in dev + test",
+   "passed": true,
+   "actual": 654897,
+   "expected": 654897
+  },
+  {
+   "check": "RPM_dataset: bursts in [dev, test]",
+   "passed": true,
+   "actual": [
+    90,
+    210
+   ],
+   "expected": [
+    90,
+    210
+   ]
+  },
+  {
+   "check": "different versions of the shared tail",
+   "passed": true,
+   "actual": 1,
+   "expected": 1
+  },
+  {
+   "check": "rows in the one tail used",
+   "passed": true,
+   "actual": 891068,
+   "expected": 891068
+  }
+ ],
+ "excluded_rows": [
+  {
+   "path": "road/ambient/ambient_highway_street_driving_long.log",
+   "start_us": 753000000,
+   "rows": 143330
+  },
+  {
+   "path": "9) Car-Hacking Dataset/normal_run_data.txt",
+   "start_us": 354505599,
+   "rows": 19522
+  },
+  {
+   "path": "9) Car-Hacking Dataset/DoS_dataset.csv",
+   "start_us": 679916054,
+   "rows": 1864
+  },
+  {
+   "path": "9) Car-Hacking Dataset/DoS_dataset.csv",
+   "start_us": 2328671777,
+   "rows": 0
+  },
+  {
+   "path": "9) Car-Hacking Dataset/Fuzzy_dataset.csv",
+   "start_us": 736518307,
+   "rows": 1957
+  },
+  {
+   "path": "9) Car-Hacking Dataset/Fuzzy_dataset.csv",
+   "start_us": 2466033286,
+   "rows": 0
+  },
+  {
+   "path": "9) Car-Hacking Dataset/Fuzzy_dataset.csv",
+   "start_us": 5005515593,
+   "rows": 891068
+  },
+  {
+   "path": "9) Car-Hacking Dataset/gear_dataset.csv",
+   "start_us": 580047935,
+   "rows": 1863
+  },
+  {
+   "path": "9) Car-Hacking Dataset/gear_dataset.csv",
+   "start_us": 1949237060,
+   "rows": 0
+  },
+  {
+   "path": "9) Car-Hacking Dataset/gear_dataset.csv",
+   "start_us": 7537362904,
+   "rows": 891068
+  },
+  {
+   "path": "9) Car-Hacking Dataset/RPM_dataset.csv",
+   "start_us": 581373500,
+   "rows": 1868
+  },
+  {
+   "path": "9) Car-Hacking Dataset/RPM_dataset.csv",
+   "start_us": 1952439571,
+   "rows": 0
+  },
+  {
+   "path": "9) Car-Hacking Dataset/RPM_dataset.csv",
+   "start_us": 9697374356,
+   "rows": 891068
+  }
+ ],
+ "entries": {
+  "hcrl/DoS_dataset#dev": {
+   "emitted": 805756,
+   "placeholder": 0,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 626217,
+    "INJECTED": 179539
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 90
+  },
+  "hcrl/DoS_dataset#tail": {
+   "emitted": 891068,
+   "placeholder": 0,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 891068
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 0
+  },
+  "hcrl/DoS_dataset#test": {
+   "emitted": 1967083,
+   "placeholder": 0,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 1559101,
+    "INJECTED": 407982
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 210
+  },
+  "hcrl/Fuzzy_dataset#dev": {
+   "emitted": 1035583,
+   "placeholder": 0,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 841268,
+    "INJECTED": 194315
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 90
+  },
+  "hcrl/Fuzzy_dataset#test": {
+   "emitted": 1910252,
+   "placeholder": 0,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 1612720,
+    "INJECTED": 297532
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 210
+  },
+  "hcrl/RPM_dataset#dev": {
+   "emitted": 1061822,
+   "placeholder": 0,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 880621,
+    "INJECTED": 181201
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 90
+  },
+  "hcrl/RPM_dataset#test": {
+   "emitted": 2666944,
+   "placeholder": 0,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 2193248,
+    "INJECTED": 473696
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 210
+  },
+  "hcrl/gear_dataset#dev": {
+   "emitted": 1073640,
+   "placeholder": 0,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 889312,
+    "INJECTED": 184328
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 90
+  },
+  "hcrl/gear_dataset#test": {
+   "emitted": 2476571,
+   "placeholder": 0,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 2063647,
+    "INJECTED": 412924
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 210
+  },
+  "hcrl/normal_run_data#train": {
+   "emitted": 692214,
+   "placeholder": 0,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 692214
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 0
+  },
+  "hcrl/normal_run_data#validation": {
+   "emitted": 277135,
+   "placeholder": 0,
+   "rejected": 1,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 277135
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 0
+  },
+  "road/accelerator_attack_drive_1": {
+   "emitted": 192019,
+   "placeholder": 12741,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "UNLABELLED": 192019
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 0
+  },
+  "road/accelerator_attack_drive_2": {
+   "emitted": 161371,
+   "placeholder": 10565,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "UNLABELLED": 161371
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 0
+  },
+  "road/accelerator_attack_reverse_1": {
+   "emitted": 189730,
+   "placeholder": 12717,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "UNLABELLED": 189730
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 0
+  },
+  "road/accelerator_attack_reverse_2": {
+   "emitted": 234028,
+   "placeholder": 15385,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "UNLABELLED": 234028
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 0
+  },
+  "road/ambient_dyno_drive_basic_long": {
+   "emitted": 2802432,
+   "placeholder": 188840,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 2802432
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 0
+  },
+  "road/ambient_dyno_drive_basic_short": {
+   "emitted": 996482,
+   "placeholder": 67142,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 996482
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 0
+  },
+  "road/ambient_dyno_drive_benign_anomaly": {
+   "emitted": 720929,
+   "placeholder": 50590,
+   "rejected": 0,
+   "segments": 3,
+   "labels": {
+    "NOT_INJECTED": 720929
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 0
+  },
+  "road/ambient_dyno_drive_extended_long": {
+   "emitted": 1335049,
+   "placeholder": 89159,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 1335049
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 0
+  },
+  "road/ambient_dyno_drive_extended_short": {
+   "emitted": 741572,
+   "placeholder": 48870,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 741572
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 0
+  },
+  "road/ambient_dyno_drive_radio_infotainment": {
+   "emitted": 874018,
+   "placeholder": 58834,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 874018
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 0
+  },
+  "road/ambient_dyno_drive_winter": {
+   "emitted": 106939,
+   "placeholder": 7209,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 106939
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 0
+  },
+  "road/ambient_dyno_exercise_all_bits": {
+   "emitted": 4136020,
+   "placeholder": 283402,
+   "rejected": 0,
+   "segments": 5,
+   "labels": {
+    "NOT_INJECTED": 4136020
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 0
+  },
+  "road/ambient_dyno_idle_radio_infotainment": {
+   "emitted": 1473098,
+   "placeholder": 99220,
+   "rejected": 0,
+   "segments": 2,
+   "labels": {
+    "NOT_INJECTED": 1473098
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 0
+  },
+  "road/ambient_dyno_reverse": {
+   "emitted": 115287,
+   "placeholder": 7760,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 115287
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 0
+  },
+  "road/ambient_highway_street_driving_diagnostics": {
+   "emitted": 1053809,
+   "placeholder": 70942,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 1053809
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 0
+  },
+  "road/ambient_highway_street_driving_long#train": {
+   "emitted": 6444308,
+   "placeholder": 434314,
+   "rejected": 0,
+   "segments": 12,
+   "labels": {
+    "NOT_INJECTED": 6444308
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 0
+  },
+  "road/ambient_highway_street_driving_long#validation": {
+   "emitted": 1686346,
+   "placeholder": 113618,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 1686346
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 0
+  },
+  "road/correlated_signal_attack_1": {
+   "emitted": 76238,
+   "placeholder": 5024,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 74151,
+    "INJECTED": 2087
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/correlated_signal_attack_1_masquerade": {
+   "emitted": 74152,
+   "placeholder": 5024,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 72065,
+    "INJECTED": 2087
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/correlated_signal_attack_2": {
+   "emitted": 65400,
+   "placeholder": 4257,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 63259,
+    "INJECTED": 2141
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/correlated_signal_attack_2_masquerade": {
+   "emitted": 63260,
+   "placeholder": 4257,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 61119,
+    "INJECTED": 2141
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/correlated_signal_attack_3": {
+   "emitted": 39267,
+   "placeholder": 2562,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 38002,
+    "INJECTED": 1265
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/correlated_signal_attack_3_masquerade": {
+   "emitted": 38003,
+   "placeholder": 2562,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 36738,
+    "INJECTED": 1265
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/fuzzing_attack_1": {
+   "emitted": 46248,
+   "placeholder": 3094,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 45656,
+    "INJECTED": 592
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/fuzzing_attack_2": {
+   "emitted": 30317,
+   "placeholder": 2034,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 29964,
+    "INJECTED": 352,
+    "AMBIGUOUS": 1
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/fuzzing_attack_3": {
+   "emitted": 12403,
+   "placeholder": 835,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 12287,
+    "INJECTED": 115,
+    "AMBIGUOUS": 1
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/max_engine_coolant_temp_attack": {
+   "emitted": 58020,
+   "placeholder": 3903,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 57977,
+    "INJECTED": 43
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/max_engine_coolant_temp_attack_masquerade": {
+   "emitted": 57978,
+   "placeholder": 3903,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 57935,
+    "INJECTED": 43
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/max_speedometer_attack_1": {
+   "emitted": 200108,
+   "placeholder": 13289,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 197663,
+    "INJECTED": 2445
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/max_speedometer_attack_1_masquerade": {
+   "emitted": 197664,
+   "placeholder": 13289,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 195219,
+    "INJECTED": 2445
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/max_speedometer_attack_2": {
+   "emitted": 136880,
+   "placeholder": 9014,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 133739,
+    "INJECTED": 3141
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/max_speedometer_attack_2_masquerade": {
+   "emitted": 133740,
+   "placeholder": 9014,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 130599,
+    "INJECTED": 3141
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/max_speedometer_attack_3": {
+   "emitted": 200449,
+   "placeholder": 13102,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 194341,
+    "INJECTED": 6108
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/max_speedometer_attack_3_masquerade": {
+   "emitted": 194342,
+   "placeholder": 13102,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 188234,
+    "INJECTED": 6108
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/reverse_light_off_attack_1": {
+   "emitted": 63654,
+   "placeholder": 4248,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 62981,
+    "INJECTED": 673
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/reverse_light_off_attack_1_masquerade": {
+   "emitted": 62982,
+   "placeholder": 4248,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 62309,
+    "INJECTED": 673
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/reverse_light_off_attack_2": {
+   "emitted": 93493,
+   "placeholder": 6135,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 91121,
+    "INJECTED": 2372
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/reverse_light_off_attack_2_masquerade": {
+   "emitted": 91122,
+   "placeholder": 6135,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 88750,
+    "INJECTED": 2372
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/reverse_light_off_attack_3": {
+   "emitted": 132118,
+   "placeholder": 8737,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 129683,
+    "INJECTED": 2435
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/reverse_light_off_attack_3_masquerade": {
+   "emitted": 129684,
+   "placeholder": 8737,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 127249,
+    "INJECTED": 2435
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/reverse_light_on_attack_1": {
+   "emitted": 124955,
+   "placeholder": 8282,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 122963,
+    "INJECTED": 1992
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/reverse_light_on_attack_1_masquerade": {
+   "emitted": 122964,
+   "placeholder": 8282,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 120972,
+    "INJECTED": 1992
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/reverse_light_on_attack_2": {
+   "emitted": 165072,
+   "placeholder": 10873,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 161382,
+    "INJECTED": 3690
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/reverse_light_on_attack_2_masquerade": {
+   "emitted": 161383,
+   "placeholder": 10873,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 157693,
+    "INJECTED": 3690
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/reverse_light_on_attack_3": {
+   "emitted": 146355,
+   "placeholder": 9697,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 144003,
+    "INJECTED": 2352
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  },
+  "road/reverse_light_on_attack_3_masquerade": {
+   "emitted": 144004,
+   "placeholder": 9697,
+   "rejected": 0,
+   "segments": 1,
+   "labels": {
+    "NOT_INJECTED": 141652,
+    "INJECTED": 2352
+   },
+   "misaligned": 0,
+   "dlc_errors": 0,
+   "injection_bursts": 1
+  }
+ }
+}

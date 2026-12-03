@@ -1,0 +1,26 @@
+{
+ "chosen_method": null,
+ "decision": {
+  "M1": {
+   "check_A_passed": false,
+   "check_B_passed": false,
+   "validation_opened": false,
+   "validation_incidents": null,
+   "check_C_passed": false,
+   "combined_incidents": null,
+   "average": null,
+   "passed": false
+  },
+  "B0": {
+   "check_A_passed": false,
+   "check_B_passed": false,
+   "validation_opened": false,
+   "validation_incidents": null,
+   "check_C_passed": false,
+   "combined_incidents": null,
+   "average": null,
+   "passed": false
+  }
+ },
+ "validation_entries": {}
+}
